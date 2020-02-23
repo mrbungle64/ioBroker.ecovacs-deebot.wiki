@@ -2,7 +2,7 @@ Table of contents
 
 * [[Models]]
 * [[Technical documentation]]
-*** Library
-*** Controls
-*** Infos
-*** Events
+** Library
+** Controls
+** Infos
+** Events
