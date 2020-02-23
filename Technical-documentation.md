@@ -2,23 +2,20 @@ This adapter uses the [ecovacs-deebot.js](https://github.com/mrbungle64/ecovacs-
 
 ## Controls
 
-| ioBroker | command | arguments |
-| -------| ------- | --------- |
-| charge | charge | |
-| clean | clean	| |
-| customArea | customArea | `mode`=`start`, area (`x1,y1,x2,y2`), number of cleanings [`1`,`2`] |
-| edge | edge | |
-| pause | pause | |
-| playSound | playSound | |
-| spot | spot | |
-| spotArea | spotArea | `mode`=`start`, areas (comma separated) |
-| spotArea_`0`-`9` | spotArea | `mode`=`start`, area [`0`-`9`] |
-| stop | stop | |
-| waterLevel | SetWaterLevel | [`1-4`] |
-
-| ioBroker | command | value list/range |
-| -------| ------- | --------- |
-| customArea_cleanings | - | number of cleanings [`1`,`2`] | 
+| ioBroker | command | vacBotCommand | arguments / value list |
+| ------- | ------- | ------- | --------- |
+| charge | charge | Charge | |
+| clean | clean | Clean	| |
+| customArea | customArea | CustomArea | `mode`=`start`, area (`x1,y1,x2,y2`), number of cleanings [`1`,`2`] |
+| customArea_cleanings | | - | number of cleanings [`1`,`2`] | 
+| edge | edge | Edge | |
+| pause | pause | Pause | |
+| playSound | playSound | PlaySound | |
+| spot | spot | Spot | |
+| spotArea | spotArea | SpotArea | `mode`=`start`, areas (comma separated) |
+| spotArea_`0`-`9` | spotArea | SpotArea | `mode`=`start`, area [`0`-`9`] |
+| stop | stop | Stop | |
+| waterLevel | SetWaterLevel | SetWaterLevel | [`1-4`] |
 
 ## Infos
 
