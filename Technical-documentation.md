@@ -32,7 +32,7 @@ This adapter uses the [ecovacs-deebot.js](https://github.com/mrbungle64/ecovacs-
 
 ## Events
 
-| event | value list/range | data type | displayed |
+| event | value list/range | type | displayed |
 | ------- | --------- | --------- | --------- |
 | CleanReport | [`auto`, `stop`, `pause`, `edge`, `spot`, `spot_area`] | string | same |
 | ChargeState | [`returning`, `charging`, `idle`] | string | same |
