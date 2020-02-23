@@ -1,3 +1,5 @@
+## Library
+
 This adapter uses the [ecovacs-deebot.js](https://github.com/mrbungle64/ecovacs-deebot.js) library.
 
 ## Controls
