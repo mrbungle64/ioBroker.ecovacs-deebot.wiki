@@ -6,3 +6,4 @@ Table of contents
 ** Controls
 ** Infos
 ** Events
+* [[Device-dependent functions and values]]
