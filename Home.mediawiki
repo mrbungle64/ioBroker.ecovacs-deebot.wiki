@@ -3,5 +3,6 @@ Table of contents
 * [[Models]]
 * [[Technical documentation]]
 ** Library
-*** Commands
+*** Controls
+*** Infos
 *** Events
