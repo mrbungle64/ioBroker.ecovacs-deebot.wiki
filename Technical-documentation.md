@@ -32,13 +32,13 @@ This adapter uses the [ecovacs-deebot.js](https://github.com/mrbungle64/ecovacs-
 
 ## Events
 
-| event | data type | value list/range | displayed |
+| event | value list/range | data type | displayed |
 | ------- | --------- | --------- | --------- |
-| CleanReport | string | [`auto`, `stop`, `pause`, `edge`, `spot`, `spot_area`] | same |
-| ChargeState | string | [`returning`, `charging`, `idle`] | same |
-| BatteryInfo | number | [`0-100`] | [`0-100`] % |
-| LifeSpan_filter | number | [`0-100`] | [`0-100`] % |
-| LifeSpan_main_brush | number | [`0-100`] | [`0-100`] % |
-| LifeSpan_side_brush | number | [`0-100`] | [`0-100`] % |
-| WaterLevel | number | [`1-4`] | [`low`,`medium`,`high`,`max`] |
-| WaterBoxInfo | boolean | [`0`,`1`] | [`true`,`false`] |
+| CleanReport | [`auto`, `stop`, `pause`, `edge`, `spot`, `spot_area`] | string | same |
+| ChargeState | [`returning`, `charging`, `idle`] | string | same |
+| BatteryInfo | [`0-100`] | number | [`0-100`] % |
+| LifeSpan_filter | [`0-100`] | number | [`0-100`] % |
+| LifeSpan_main_brush | [`0-100`] | number | [`0-100`] % |
+| LifeSpan_side_brush | [`0-100`] | number | [`0-100`] % |
+| WaterLevel | [`1-4`] | number | [`low`,`medium`,`high`,`max`] |
+| WaterBoxInfo | [`0`,`1`] | boolean | [`true`,`false`] |
