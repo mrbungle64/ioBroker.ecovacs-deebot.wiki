@@ -42,3 +42,4 @@ This adapter uses the [ecovacs-deebot.js](https://github.com/mrbungle64/ecovacs-
 | LifeSpan_side_brush | [`0-100`] | number | [`0-100`] % |
 | WaterLevel | [`1-4`] | number | [`low`,`medium`,`high`,`max`] |
 | WaterBoxInfo | [`0`,`1`] | boolean | [`true`,`false`] |
+| DustBoxInfo | [`0`,`1`] | boolean | [`true`,`false`] |
