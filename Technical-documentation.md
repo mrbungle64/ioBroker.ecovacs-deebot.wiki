@@ -4,6 +4,8 @@ This adapter uses the [ecovacs-deebot.js](https://github.com/mrbungle64/ecovacs-
 
 ## Controls
 
+[Technical-documentation]()
+
 | ioBroker | command | vacBotCommand | arguments / value list |
 | ------- | ------- | ------- | --------- |
 | charge | charge | Charge | |
