@@ -2,16 +2,18 @@
 
 | function | depends on |
 | ------- | ------- |
-| [[edge]] | (without) mapping capability |
-| [[spot]] | (without) mapping capability |
-| [[customArea]] | (with) mapping capability |
-| [[spotArea]] | (with) mapping capability |
-| [[waterLevel]] | (with) mopping capability |
+| [[control.edge]] | (without) mapping capability |
+| [[control.spot]] | (without) mapping capability |
+| [[control.customArea]] | (with) mapping capability |
+| [[control.spotArea]] | (with) mapping capability |
+| [[control.waterLevel]] | (with) mopping capability |
 
 ## Values
 
 | value | depends on |
 | ------- | ------- |
-| [[waterLevel]] | (with) mopping capability |
-| [[waterbox]] | (with) mopping capability |
-| [[dustbox]] | models sending dustbox event |
+| [[info.waterLevel]] | (with) mopping capability |
+| [[info.waterbox]] | (with) mopping capability |
+| [[info.dustbox]] | models sending [[DustBoxST]] event |
+| [[info.ip]] | models sending [[NetInfo]] event |
+| [[info.wifiSSID]] | models sending [[NetInfo]] event |
