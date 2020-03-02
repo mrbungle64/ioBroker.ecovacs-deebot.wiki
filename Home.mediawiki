@@ -2,8 +2,8 @@ Table of contents
 
 * [[Models]]
 * [[Technical documentation]]
-** Library
-** Controls
-** Infos
-** Events
+** [[Technical documentation#Library|Library]]
+** [[Technical documentation#Controls|Controls]]
+** [[Technical documentation#Infos|Infos]]
+** [[Technical documentation#Events|Events]]
 * [[Device-dependent functions and values]]
