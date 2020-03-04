@@ -24,3 +24,8 @@
 | dustbox | yes | - |
 | error | yes | - |
 | waterbox | yes | - |
+
+| [[map]] | working | remark |
+| - | - | - |
+| chargePosition | yes | - |
+| deebotPosition | yes | - |
