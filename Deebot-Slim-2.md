@@ -1,9 +1,9 @@
-| consumable | working  | remark |
+| [[consumable]] | working  | remark |
 | - | - | - |
 | filter | yes | - |
 | side_brush | yes | - |
 
-| control | working | remark |
+| [[control]] | working | remark |
 | - | - | - |
 | charge | yes | |
 | clean | yes | |
@@ -11,7 +11,7 @@
 | spot | yes | |
 | stop | yes | |
 
-| info | working | remark |
+| [[info]] | working | remark |
 | - | - | - |
 | battery | yes | |
 | chargestatus | yes | |
