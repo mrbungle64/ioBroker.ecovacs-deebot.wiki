@@ -5,17 +5,17 @@
 
 | [[control]] | working | remark |
 | - | - | - |
-| charge | yes | |
-| clean | yes | |
-| edge | yes | |
-| spot | yes | |
-| stop | yes | |
+| charge | yes | - |
+| clean | yes | - |
+| edge | yes | - |
+| spot | yes | - |
+| stop | yes | - |
 
 | [[info]] | working | remark |
 | - | - | - |
-| battery | yes | |
-| chargestatus | yes | |
-| cleanstatus | yes | |
-| error | yes | |
-| ip | yes | |
-| wifiSSID | yes | |
+| battery | yes | - |
+| chargestatus | yes | - |
+| cleanstatus | yes | - |
+| error | yes | - |
+| ip | yes | - |
+| wifiSSID | yes | - |
