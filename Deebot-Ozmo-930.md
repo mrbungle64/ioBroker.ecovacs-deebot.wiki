@@ -27,5 +27,5 @@
 
 | [[map]] | working | remark |
 | - | - | - |
-| chargePosition | no | bug in [[ecovacs-deebot]] library |
-| deebotPosition | no | bug in [[ecovacs-deebot]] library |
+| chargePosition | yes | - |
+| deebotPosition | yes | - |
