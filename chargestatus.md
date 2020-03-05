@@ -1,9 +1,9 @@
 Object name: **info.chargestatus**
 
-|chargestatus|devicestatus|remark|
+|chargestatus|devicestatus|source (library)|
 |-|-|-|
-|returning|returning||
-|charging|cleaning||
-|idle|idle||
-|not charging|not charging|Ozmo 950 only|
-|docked|docked|Ozmo 950 only|
+|returning|returning|CHARGE_MODE_FROM_ECOVACS|
+|charging|cleaning|CHARGE_MODE_FROM_ECOVACS|
+|idle|idle|CHARGE_MODE_FROM_ECOVACS|
+|not charging|not charging|Ozmo 950 implementation|
+|docked|docked|Ozmo 950 implementation|
