@@ -19,8 +19,8 @@
 | [[info]] | working | remark |
 | - | - | - |
 | battery | yes | - |
-| chargestatus | yes | - |
-| cleanstatus | yes | - |
+| [[chargestatus]] | yes | - |
+| [[cleanstatus]] | yes | - |
 | dustbox | yes | - |
 | error | yes | - |
 | waterbox | yes | - |
