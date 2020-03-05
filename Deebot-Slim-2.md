@@ -14,8 +14,8 @@
 | [[info]] | working | remark |
 | - | - | - |
 | battery | yes | - |
-| chargestatus | yes | - |
-| cleanstatus | yes | - |
+| [[chargestatus]] | yes | - |
+| [[cleanstatus]] | yes | - |
 | error | yes | - |
 | ip | yes | - |
 | wifiSSID | yes | - |
