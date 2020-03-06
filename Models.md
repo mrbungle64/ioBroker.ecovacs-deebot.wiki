@@ -1,5 +1,13 @@
 ## What is working in detail
 
+### Consumable
+
+| model | filter | main_brush | side_brush |
+| - | - | - | - |
+| [[Deebot Slim 2]] | x | n/a | x |
+| [[Deebot Ozmo 930]] | x | x | x |
+| [[Deebot Ozmo 950]] | x | x | x |
+
 ### Buttons and control
 
 | model | pause | spot | edge | playSound |
