@@ -9,16 +9,14 @@
 | [[Deebot 710/711]] | | x | x | x |
 | [[Deebot Ozmo 610]] | x | x | x | x | x | X | x |
 
-| model | pause | spotArea | customArea ** | playSound | waterLevel |
+| model | pause | spotArea | customArea * | playSound | waterLevel |
 | - | - | - | - | - | - |
 | [[Deebot 900/901]] | x | x | x | | n/a |
 | [[Deebot Ozmo 900]] | x | x | x | x | x |
 | [[Deebot Ozmo 930]] | x | x | x | x | x |
 | [[Deebot Ozmo 950]] | x | x | x | x | x |
 
-*) "basic" commands are `clean` (`auto`), `charge`, `stop`. They are not listed separately here.
-
-**) incl. number of `cleanings`
+*) incl. number of `cleanings`
 
 ### Info and status
 
