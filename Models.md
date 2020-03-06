@@ -31,6 +31,11 @@
 
 *) incl. number of `cleanings`
 
+For all models listed above the following buttons are working:
+* [[charge]]
+* [[clean]]
+* [[stop]]
+
 ### [[info]] and status
 
 | model | [[chargestatus]] | [[cleanstatus]] | [[waterLevel]] | [[waterbox]] | [[dustbox]] | [[error]] |
