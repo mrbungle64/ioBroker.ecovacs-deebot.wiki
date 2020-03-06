@@ -1,6 +1,6 @@
 ## What is working in detail
 
-### Consumable
+### [[consumable]]
 
 | model | filter | main_brush | side_brush |
 | - | - | - | - |
@@ -9,20 +9,20 @@
 | [[Deebot Ozmo 930]] | x | x | x |
 | [[Deebot Ozmo 950]] | x | x | x |
 
-### Buttons and control
+### buttons and control
 
-#### Models with spot and edge functions
+#### models with spot and edge functions
 
-| model | pause | spot | edge | playSound |
+| model | [[pause]] | [[spot]] | [[edge]] | [[playSound]] |
 | - | - | - | - | - |
 | [[Deebot Slim 2]] | n/a | x | x | n/a | x | n/a | n/a |
 | [[Deebot 600/601/605]] | | x | x | |
 | [[Deebot 710/711]] | | x | x | x |
 | [[Deebot Ozmo 610]] | x | x | x | x | x | X | x |
 
-#### Models with spot and custom area functions
+#### models with spot and custom area functions
 
-| model | pause | spotArea | customArea * | playSound | waterLevel |
+| model | [[pause]] | [[spotArea]] | [[customArea]] * | [[playSound]] | [[waterLevel]] |
 | - | - | - | - | - | - |
 | [[Deebot 900/901]] | x | x | x | | n/a |
 | [[Deebot Ozmo 900]] | x | x | x | x | x |
@@ -31,9 +31,9 @@
 
 *) incl. number of `cleanings`
 
-### Info and status
+### [[info]] and status
 
-| model | chargestatus | cleanstatus | waterLevel | waterbox | dustbox | error |
+| model | [[chargestatus]] | [[cleanstatus]] | [[waterLevel]] | [[waterbox]] | [[dustbox]] | [[error]] |
 | - | - | - | - | - | - | - |
 | [[Deebot Slim 2]] | x | x | n/a | n/a | | x |
 | [[Deebot 600/601/605]] | x | x | | | | |
