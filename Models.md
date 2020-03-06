@@ -9,7 +9,7 @@
 | [[Deebot Ozmo 930]] | x | x | x |
 | [[Deebot Ozmo 950]] | x | x | x |
 
-### buttons and control
+### [[buttons]] and control
 
 #### models with spot and edge functions
 
