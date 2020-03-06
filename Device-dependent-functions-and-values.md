@@ -14,6 +14,6 @@
 | - | - | - |
 | info | [[waterLevel]] | (with) mopping capability |
 | info | [[waterbox]] | (with) mopping capability |
-| info | [[dustbox]] | models sending [[DustBoxST]] event |
-| info | [[ip]] | models sending [[NetInfo]] event |
-| info | [[wifiSSID]] | models sending [[NetInfo]] event |
+| info | [[dustbox]] | models sending [DustBoxInfo](https://github.com/mrbungle64/ecovacs-deebot.js/wiki/DustBoxInfo) event |
+| info | [[ip]] | models sending [NetInfo](https://github.com/mrbungle64/ecovacs-deebot.js/wiki/NetInfo) event |
+| info | [[wifiSSID]] | models sending [NetInfo](https://github.com/mrbungle64/ecovacs-deebot.js/wiki/NetInfo) event |
