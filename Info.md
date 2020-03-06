@@ -1,4 +1,4 @@
-## Info
+# objects
 
 | channel | name | description |
 | --- | --- | --- |
