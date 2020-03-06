@@ -1,4 +1,4 @@
-### buttons
+## objects
 
 | channel | name | description |
 | --- | --- | --- |
