@@ -22,14 +22,12 @@
 
 #### models with spot and custom area functions
 
-| model | [[pause]] | [[spotArea]] | [[customArea]] * | [[playSound]] | [[waterLevel]] |
+| model | [[pause]] | [[spotArea]] | [[customArea]] | [[playSound]] | [[waterLevel]] |
 | - | - | - | - | - | - |
 | [[Deebot 900/901]] | x | x | x | | n/a |
 | [[Deebot Ozmo 900]] | x | x | x | x | x |
 | [[Deebot Ozmo 930]] | x | x | x | x | x |
 | [[Deebot Ozmo 950]] | x | x | x | x | x |
-
-*) incl. number of `cleanings`
 
 For all models listed above the following buttons are working:
 * [[charge]]
