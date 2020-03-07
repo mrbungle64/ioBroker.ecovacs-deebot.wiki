@@ -6,7 +6,7 @@
 
 ### Area/zone cleaning
 
-* [[SpotArea]]
-* [[CustomArea]]
+* [[spotArea]]
+* [[customArea]]
 * WaterLevel
   * Control and display water level (`low`, `medium`, `high` and `max`)
