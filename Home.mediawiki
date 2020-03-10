@@ -8,6 +8,7 @@ Table of contents
 ** [[Control]]
 ** [[Info]]
 ** [[Map]]
+* [[FAQ]]
 * [[Technical documentation]]
 ** [[Technical documentation#Library|Library]]
 ** [[Technical documentation#Controls|Controls]]
