@@ -29,6 +29,7 @@
 | [[cleanstatus]] | yes | - |
 | dustbox | yes | - |
 | error | yes | - |
+| sleepStatus | yes | - |
 | waterbox | yes | - |
 
 | [[map]] | working | remark |
