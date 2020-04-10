@@ -14,3 +14,4 @@ Table of contents
 ** [[Technical documentation#Controls|Controls]]
 ** [[Technical documentation#Infos|Infos]]
 ** [[Technical documentation#Events|Events]]
+* [[Feature requests]]
