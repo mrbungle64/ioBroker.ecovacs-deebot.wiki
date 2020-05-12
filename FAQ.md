@@ -1,3 +1,10 @@
+## no connection to objects DB
+
+"no connection to objects DB" appears. What does that mean?
+
+* We don't know yet ...
+* but this message can be ignored because it seems that is has no effect on running the adapter.
+
 ## Failure code 0002
 
 "Failure code 0002" appears. What does that mean?
