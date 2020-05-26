@@ -14,7 +14,7 @@
 |Sound configuration|implement get/setVoice (language) and get/setVolume (for true silent mode)|6||
 |additional commands|carpetPressure, AdvancedMode, Block (do not disturb times), dusterRemind|6||
 |Debugging|send raw command, retrieve raw response|8||
-|Automated testing|Extend automated tests|7||
+|Automated testing|Extend and improve automated tests|7||
 
 ## Already implemented
 |Request|Short description|Priotity|Status|
