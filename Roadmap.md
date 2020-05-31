@@ -4,7 +4,7 @@
 |Sound configuration|implement get/setVoice (language) and get/setVolume (for true silent mode)||
 |additional commands|carpetPressure, AdvancedMode, Block (do not disturb times), dusterRemind||
 |Autom. reconnect|Automatically reconnect if connection lost||
-|Compact mode|Compact mode support||
+|Compact mode|Compact mode support|in progress|
 |Deactivate/reactivate zones|Implement deactivation/reactivation of virtual walls, no mopping zones (setting map elements)||
 |Debugging|send raw command, retrieve raw response||
 |bot offline status|detect if bot is offline and retrieve last known position image & timestamp||
