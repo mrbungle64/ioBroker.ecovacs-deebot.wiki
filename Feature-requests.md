@@ -6,7 +6,7 @@
 |Compact mode|Compact mode support|8|||
 |Area specific values|Implement opportunity to set different cleaning power and water level for areas|6|||
 |Deactivate/reactivate zones|Implement deactivation/reactivation of virtual walls, no mopping zones (setting map elements)|8|||
-|Save areas|Implement opportunity to save the last used custom area values|8|x|in progress|
+|Save areas|Implement opportunity to save the last used custom area values|8|x|ready for testing|
 |Live map|Implement live map incl. the position of bot and charger|6|||
 |Display schedules|Prepare schedules (e.g. to display in VIS)|5|||
 |Edit Schedules|Implement opportunity to edit schedules|4|||
