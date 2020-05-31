@@ -1,6 +1,6 @@
 |Request|Short description|Status|
 |-|-|-|
-|Save areas|Implement opportunity to save the last used custom area values|in progress|
+|Save areas|Implement opportunity to save the last used custom area values|ready for testing|
 |Sound configuration|implement get/setVoice (language) and get/setVolume (for true silent mode)||
 |additional commands|carpetPressure, AdvancedMode, Block (do not disturb times), dusterRemind||
 |Autom. reconnect|Automatically reconnect if connection lost||
