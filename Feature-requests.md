@@ -3,7 +3,7 @@
 |Management for clean logs|save more than the delivered last 20 logs, download map images to disk|8 / 7|||
 |Autom. reconnect|Automatically reconnect if connection lost|9|||
 |bot offline status|detect if bot is offline and retrieve last known position image & timestamp|7 / 8|||
-|Compact mode|Compact mode support|8||in progress|
+|Compact mode|Compact mode support|8||ready for testing|
 |Area specific values|Implement opportunity to set different cleaning power and water level for areas|6|||
 |Deactivate/reactivate zones|Implement deactivation/reactivation of virtual walls, no mopping zones (setting map elements)|8|||
 |Save areas|Implement opportunity to save the last used custom area values|8|x|ready for testing|
