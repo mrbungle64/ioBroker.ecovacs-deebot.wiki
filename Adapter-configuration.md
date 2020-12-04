@@ -9,13 +9,9 @@
 | Country code (continent) | Selection of pre-defined country codes (incl. continent) |
 | Device number | Selection for the current instance if you use multiple devices |
 
-### Areas
+### Experimental
 
-| name | description |
-| --- | --- |
-| Number of spot areas | Number of sport areas defined in the Ecovacs app (default `0`) |
-
-### Features
+These functions are either experimental or activating the function for an unsupported model is experimental.
 
 | name | description |
 | --- | --- |
@@ -39,4 +35,8 @@
 
 | name | description |
 | --- | --- |
+| - | Polling interval (seconds)
+| - | Synchronize spotArea buttons in the "control" channel
+| - | Suppress "unknown" value for "map.deebotPositionCurrentSpotAreaID" state
 | - | Enable workaround for [weird battery values](https://github.com/mrbungle64/ioBroker.ecovacs-deebot/issues/34) |
+| - | Use alternative API call for lastCleaningMapImageURL and lastCleaningTimestamp (Ozmo 920/950) |
