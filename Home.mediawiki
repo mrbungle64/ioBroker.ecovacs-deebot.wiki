@@ -1,13 +1,7 @@
 Table of contents
 
 * [[Models]]
-* Usage
-** [[Adapter configuration]]
-** [[Device-dependent functions and values]]
-** [[Consumable]]
-** [[Control]]
-** [[Info]]
-** [[Map]]
+* [[Adapter configuration]]
 * [[FAQ]]
 * [[Technical documentation]]
 ** [[Technical documentation#Library|Library]]
