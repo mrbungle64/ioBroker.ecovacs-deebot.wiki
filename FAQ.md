@@ -25,3 +25,7 @@ node-pre-gyp ERR! build error node-pre-gyp ERR! stack Error: Failed to execute '
      at ChildProcess.emit (events.js:315:20)node-pre-gyp ERR! stack     at maybeClose (internal/child_process.js:1048:16)node-pre-gyp ERR! stack     at Process.ChildProcess._handle.onexit (internal/child_process.js:288:5)node-pre-gyp ERR! System Linux 5.4.79-v7+node-pre-gyp ERR! command "/usr/bin/node" "/opt/iobroker/node_modules/.bin/node-pre-gyp" "install" "--fallback-to-build"node-pre-gyp ERR! cwd
  /opt/iobroker/node_modules/canvasnode-pre-gyp ERR! node -v v14.15.1node-pre-gyp ERR! node-pre-gyp -v v0.11.0node-pre-gyp ERR! not ok 
 ```
+
+### There's a strange behavior of the battery value on Deebot 900/901
+
+It's very likely that this is a firmware bug. You can use the corresponding option in the adapter config as a workaround.
