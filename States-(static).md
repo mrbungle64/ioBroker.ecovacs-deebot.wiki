@@ -1,3 +1,5 @@
+Remark: Several states are not available on all devices.
+
 |State|Short description|
 |-|-|
 |cleaninglog.last20Logs|The last 20 cleaning logs|
@@ -59,7 +61,7 @@
 |info.error|Error messages|
 |info.errorCode|Error code|
 |info.debugMessage|Debug messages from library|
-|info.battery|Battery status|
+|info.battery|Battery status (0-100%)|
 |info.deviceStatus|Device status|
 |info.cleanstatus|Clean status|
 |info.chargestatus|Charge status|
