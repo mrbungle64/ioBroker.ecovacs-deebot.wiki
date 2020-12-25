@@ -27,8 +27,8 @@
 |control.waterLevel|Water level|
 |control.move.backward|Move backward|
 |control.move.forward|Move forward|
-|control.move.left|Spin left|
-|control.move.right|Spin right|
+|control.move.left|Rotate left|
+|control.move.right|Rotate right|
 |control.move.stop|Stop|
 |control.spot|Start spot cleaning|
 |control.edge|Start edge cleaning|
