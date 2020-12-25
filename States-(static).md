@@ -13,25 +13,25 @@
 |consumable.main_brush_reset|Reset main brush to 100%|
 |consumable.side_brush|Side brush lifespan|
 |consumable.side_brush_reset|Reset side brush to 100%|
-|control.clean|start automatic cleaning|
-|control.charge|go back to charging station|
-|control.stop|stop cleaning|
-|control.pause|pause cleaning|
-|control.resume|resume cleaning|
+|control.clean|Start automatic cleaning|
+|control.charge|Go back to charging station|
+|control.stop|Stop cleaning|
+|control.pause|Pause cleaning|
+|control.resume|Resume cleaning|
 |control.relocate|Relocate the bot|
 |control.spotArea|Cleaning multiple spot areas (comma-separated list)|
 |control.spotArea_cleanings|Spot area cleanings|
-|control.playSound|play sound for locating the device|
-|control.playIamHere|play I am here|
+|control.playSound|Play sound for locating the device|
+|control.playIamHere|Play "I am here" for locating the device|
 |control.cleanSpeed|Clean Speed|
 |control.waterLevel|Water level|
-|control.move.backward|backward|
-|control.move.forward|forward|
-|control.move.left|spin left|
-|control.move.right|spin right|
-|control.move.stop|stop|
-|control.spot|start spot cleaning|
-|control.edge|start edge cleaning|
+|control.move.backward|Move backward|
+|control.move.forward|Move forward|
+|control.move.left|Spin left|
+|control.move.right|Spin right|
+|control.move.stop|Stop|
+|control.spot|Start spot cleaning|
+|control.edge|Start edge cleaning|
 |control.extended.goToPosition|Go to position|
 |control.extended.pauseWhenEnteringSpotArea|Pause when entering the specified spotArea|
 |control.extended.pauseWhenLeavingSpotArea|Pause when leaving the specified spotArea|
