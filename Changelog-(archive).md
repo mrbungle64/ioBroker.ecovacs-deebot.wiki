@@ -1,5 +1,53 @@
 ## Changelog
 
+### 1.0.12
+* Using library version 0.5.5
+* Added some more T8 models
+* Several improvements and fixes
+
+### 1.0.11
+* Enabled some features for OZMO 900
+* Several minor improvements
+
+### 1.0.10
+* Using library version 0.5.4
+* Several improvements and fixes
+* Added available spot area boundaries to "map" channel (read only)
+
+### 1.0.9
+* Using library version 0.5.3
+* Added some experimental features (for a few models only)
+* Added option for virtual boundaries and some further improvements to adapter config
+* Some improvements for js-controller 3.2.x
+
+### 1.0.8
+* Using library version 0.5.2 (0.5.2-beta.1)
+* Added available virtualBoundaries channel for Deebot 900/901 and Ozmo 930 (read only)
+* Added "volume" and buttons for resetting consumable values for 950 type models (920/950/T8)
+* Improved synchronization of spot area buttons
+* Add option for setting the language for spot area names
+* Added some experimental features (for a few models only)
+* Several enhancements and fixes
+* Bump some dependencies
+
+### 1.0.7
+* Using library version 0.5.1 (0.5.1-beta.3)
+* Initial support for Deebot U2 series
+* Improved support for Ozmo T8 models
+* (boriswerner) Fixed cleaning log for 950 type models (920/950/T8)
+* (boriswerner) Added available virtualBoundaries to "map" channel (currently read only)
+* Improved handling of device classes
+* Several enhancements and fixes
+
+### 1.0.6
+* Using library version 0.5.0-beta.0
+* Fix for running multiple devices
+* Support for additional Ozmo T8 models
+* Add option to synchronize spotArea buttons
+* Set state value for triggered buttons to false
+* Add option to suppress "unknown" value for "map.deebotPositionCurrentSpotAreaID" state
+* Further enhancements and fixes
+
 ### 1.0.5
 * Bump library to 0.4.25
 * Initial support for Ozmo T8 and T8+
