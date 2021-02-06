@@ -37,7 +37,7 @@
 |stop|Reinigung stoppen|
 |waterLevel|Wasserdurchflussrate ändern|
 
-# Info
+# Info (diverse Informationen)
 |ID|Beschreibung|
 |-|-|
 |battery|Akkustand in %|
@@ -62,3 +62,23 @@
 |waterbox|Zeigt an, ob der Wasserbehälter angebracht ist|
 |wifiSSID|Name des verbundenen WLAN-Netzwerks|
 |wifiSignal|Signalstärke (RSSI-Pegel)|
+
+# Map (Karten-spezifische Informationen)
+|ID|Beschreibung|
+|-|-|
+|chargePosition|Position wenn es lädt (x,y,angle)|
+|currentMapIndex|Index der aktuell genutzen Karte|
+|currentMapMID|ID der aktuell genutzen Karte|
+|currentMapName|Name der aktuell genutzen Karte|
+|deebotDistanceToChargePosition|Entfernung des Geräts zur Ladestation|
+|deebotPosition|Position des Geräts (x,y,angle)|
+|deebotPositionCurrentSpotAreaID|ID der SpotArea in der sich das Gerät aktuell befindet|
+|deebotPositionCurrentSpotAreaName|Name der SpotArea in der sich das Gerät aktuell befindet|
+|deebotPositionIsInvalid||
+|deebotPosition_angle|Ausrichtung des Geräts (360°)|
+|deebotPosition_x|Position des Geräts in der Karte (x-Koordinate)|
+|deebotPosition_y|Position des Geräts in der Karte (y-Koordinate)|
+|lastUsedCustomAreaValues|Werte der zuletzt durchgeführten Benutzdefinierten Reinigung|
+|lastUsedCustomAreaValues_rerun|Wiederholung der zuletzt durchgeführten Benutzdefinierten Reinigung|
+|lastUsedCustomAreaValues_save|Speichert den Wert des Datenpunkts "lastUsedCustomAreaValues" dauerhauft|
+|relocationState||
