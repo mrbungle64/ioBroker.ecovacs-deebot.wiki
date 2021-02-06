@@ -19,7 +19,7 @@
 |side_brush|Seitenbürste|
 |side_brush_reset|Reset der Seitenbürste|
 
-# control (Steuerung)
+# control (Steuerungselemente)
 |ID|Beschreibung|
 |-|-|
 |charge|Zur Ladestation fahren|
@@ -36,6 +36,26 @@
 |spotArea_cleanings|Anzahl der Durchgänge bei Bereichsreinigung|
 |stop|Reinigung stoppen|
 |waterLevel|Wasserdurchflussrate ändern|
+
+## control.extended (erweiterte Steuerungselemente)
+|ID|Beschreibung|
+|-|-|
+|continuousCleaning|Kontinuierliche Reinigung|
+|doNotDisturb|Nicht-Stören-Modus|
+|goToPosition|Zu einer definierten Position fahren|
+|pauseBeforeDockingChargingStation|Einmalig pausieren bevor an der Ladestation angedockt wird|
+|pauseBeforeDockingIfWaterboxInstalled|Wenn der Wasserbehälter angebracht ist pausieren bevor an der Ladestation angedockt wird|
+|pauseWhenEnteringSpotArea|Einmalig pausieren wenn die eingetragene SpotArea erreicht ist|
+|pauseWhenLeavingSpotArea|Einmalig pausieren wenn die eingetragene SpotArea verlassen wird|
+
+## control.move (manuelle Steuerung)
+|ID|Beschreibung|
+|-|-|
+|backward|Rückwärts|
+|forward|Vorwärts|
+|left|Links|
+|right|Rechts|
+|stop|Stop|
 
 # Info (diverse Informationen)
 |ID|Beschreibung|
