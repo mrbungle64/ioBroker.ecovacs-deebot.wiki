@@ -103,17 +103,17 @@
 |lastUsedCustomAreaValues_save|Speichert den Wert des Datenpunkts "lastUsedCustomAreaValues" dauerhauft|
 |relocationState||
 
-## savedCustomAreas (gespeicherte Benutzerdefinierte Bereiche)
+## map.savedCustomAreas (gespeicherte Benutzerdefinierte Bereiche)
 |ID|Beschreibung|
 |-|-|
 |||
 
-## spotAreas (Bereiche)
+## map.[MapMID].spotAreas (Bereiche)
 |ID|Beschreibung|
 |-|-|
 |||
 
-## virtualBoundaries (Virtuelle Grenzen)
+## map.[MapMID].virtualBoundaries (Virtuelle Grenzen)
 |ID|Beschreibung|
 |-|-|
 |||
