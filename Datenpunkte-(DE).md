@@ -36,3 +36,29 @@
 |spotArea_cleanings|Anzahl der Durchgänge bei Bereichsreinigung|
 |stop|Reinigung stoppen|
 |waterLevel|Wasserdurchflussrate ändern|
+
+# Info
+|ID|Beschreibung|
+|-|-|
+|battery|Akkustand in %|
+|canvasModuleIsInstalled|Zeigt an, ob mit der Library das Canvas Modul installiert wurde|
+|chargestatus|Von Ecovacs gemeldeter Ladestatus|
+|cleanstatus|Von Ecovacs gemeldeter Reinigungsstatus|
+|communicationProtocol|MQTT oder XMPP|
+|connection|Verbindungsstatus vom Adapter|
+|debugMessage|Vorgesehen für Meldungen aus der Library|
+|deviceClass|Von Ecovacs vergebenes Kürzel für Modell|
+|deviceImageURL|URL zu einem Bild des Modells bei Ecovacs|
+|deviceIs950type|Zeigt an, ob das Modell ein 950er Typ ist|
+|deviceModel|Modellbezeichnung von Ecovacs|
+|deviceName|In der Mobile App vergebener Name für das Gerät|
+|deviceStatus|Vom Adapter erzeugter Betriebsstatus|
+|error|Ausgeschriebener Error Code|
+|errorCode|Numerischer Error Code|
+|ip|IP-Adresse vom Gerät|
+|mac|MAC-Adresse vom Gerät|
+|sleepStatus|Zeigt an, ob das Gerät im Standby/Sleep-Modus ist|
+|version|Version des Adapters und der Library|
+|waterbox|Zeigt an, ob der Wasserbehälter angebracht ist|
+|wifiSSID|Name des verbundenen WLAN-Netzwerks|
+|wifiSignal|Signalstärke (RSSI-Pegel)|
