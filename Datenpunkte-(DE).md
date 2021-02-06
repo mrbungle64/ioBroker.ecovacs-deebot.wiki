@@ -102,3 +102,18 @@
 |lastUsedCustomAreaValues_rerun|Wiederholung der zuletzt durchgeführten Benutzdefinierten Reinigung|
 |lastUsedCustomAreaValues_save|Speichert den Wert des Datenpunkts "lastUsedCustomAreaValues" dauerhauft|
 |relocationState||
+
+## savedCustomAreas (gespeicherte Benutzerdefinierte Bereiche)
+|ID|Beschreibung|
+|-|-|
+|||
+
+## spotAreas (Bereiche)
+|ID|Beschreibung|
+|-|-|
+|||
+
+## virtualBoundaries (Virtuelle Grenzen)
+|ID|Beschreibung|
+|-|-|
+|||
