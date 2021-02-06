@@ -18,3 +18,21 @@
 |main_brush_reset|Reset der Hauptbürste|
 |side_brush|Seitenbürste|
 |side_brush_reset|Reset der Seitenbürste|
+
+# control (Steuerung)
+|ID|Beschreibung|
+|-|-|
+|charge|Zur Ladestation fahren|
+|clean|Automatikreinigung starten|
+|cleanSpeed|Saugkraft ändern|
+|customArea|Benutzerdefinierte Reinigung starten|
+|customArea_cleanings|Anzahl der Durchgänge bei Benutzerdef. Reinigung|
+|pause|Pause|
+|playIamHere|"Ich bin hier" abspielen|
+|playSound|Sound abspielen|
+|relocate|Den Standort ändern|
+|resume|Fortsetzen (wenn pausiert)|
+|spotArea|Bereichsreinigung starten|
+|spotArea_cleanings|Anzahl der Durchgänge bei Bereichsreinigung|
+|stop|Reinigung stoppen|
+|waterLevel|Wasserdurchflussrate ändern|
