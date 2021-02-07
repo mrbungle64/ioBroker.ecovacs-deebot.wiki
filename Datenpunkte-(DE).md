@@ -67,10 +67,10 @@
 |continuousCleaning|Kontinuierliche Reinigung|
 |doNotDisturb|Nicht-Stören-Modus|
 |goToPosition|Zu einer definierten Position fahren|
-|pauseBeforeDockingChargingStation|Einmalig pausieren bevor an der Ladestation angedockt wird|
-|pauseBeforeDockingIfWaterboxInstalled|Wenn der Wasserbehälter angebracht ist pausieren bevor an der Ladestation angedockt wird|
-|pauseWhenEnteringSpotArea|Einmalig pausieren wenn die eingetragene SpotArea erreicht ist|
-|pauseWhenLeavingSpotArea|Einmalig pausieren wenn die eingetragene SpotArea verlassen wird|
+|pauseBeforeDockingChargingStation|Einmalig pausieren, bevor an der Ladestation angedockt wird|
+|pauseBeforeDockingIfWaterboxInstalled|Wenn der Wasserbehälter angebracht ist pausieren, bevor an der Ladestation angedockt wird|
+|pauseWhenEnteringSpotArea|Einmalig pausieren ,wenn die eingetragene SpotArea erreicht ist|
+|pauseWhenLeavingSpotArea|Einmalig pausieren, wenn die eingetragene SpotArea verlassen wird|
 
 ## control.move (manuelle Steuerung)
 
