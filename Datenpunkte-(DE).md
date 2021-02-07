@@ -1,10 +1,9 @@
 # Anmerkungen
 
-* Die Mehrzahl der Datenpunkte sind vom Modell anhängig
-* Die größte Wahrscheinlichkeit, dass alle bzw. alle möglichen Datenpunkte befüllt werden, hat man bei den [vollständig supporteten](https://github.com/mrbungle64/ioBroker.ecovacs-deebot#supported-models) Modellen.
-* In den Adapter Einstellungen kann man diverse (aber nicht alle) Datenpunkte aktivieren - falls nicht standardmäßig vorhanden.
-* Datenpunkte, welche bei jedem Modell vorhanden sind werden **fett** dargestellt. 
-* Datenpunkte bzw. dessen Ordner, welche dynamisch erzeugt werden (z.B. abhängig von den Bereichen) sind *kursiv* dargestellt 
+* Die Mehrzahl der Datenpunkte sind vom Modell anhängig. Die höchste Wahrscheinlichkeit, dass alle möglichen Datenpunkte befüllt werden, hat man bei den [vollständig supporteten](https://github.com/mrbungle64/ioBroker.ecovacs-deebot#supported-models) Modellen
+* In den Adapter Einstellungen kann man diverse (aber nicht alle) Datenpunkte aktivieren - falls nicht standardmäßig für das Modell vorhanden
+* Datenpunkte, welche bei jedem Modell vorhanden sind werden **fett** dargestellt
+* Datenpunkte bzw. dessen Ordner, welche dynamisch erzeugt werden (z.B. abhängig von den Bereichen) sind *kursiv* dargestellt
 
 # cleaninglog (Reinigungsprotokoll)
 
@@ -38,7 +37,7 @@
 # control (Steuerungselemente)
 
 * Sämtliche Karten-/Bereichsreinigungsfunktionen sind nur bei Modellen mit Laser- und Kamera-Navigation verfügbar
-* Edge- und Spot-Funktion sind nur bei den anderen Modellen verfügbar
+* Edge- und Spot-Funktion sind nur bei den anderen Modellen verfügbar (Random- bzw. Chaos-Navigation)
 * Vereinfacht ausgedrückt: Der Funktionsumfang entspricht normalerweise dem, was auch in der Mobile App möglich ist
 
 |ID|Beschreibung|
