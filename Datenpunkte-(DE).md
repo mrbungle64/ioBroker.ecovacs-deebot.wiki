@@ -64,9 +64,9 @@
 
 |ID|Beschreibung|
 |-|-|
-|continuousCleaning|Kontinuierliche Reinigung|
-|doNotDisturb|Nicht-Stören-Modus|
-|goToPosition|Zu einer definierten Position fahren|
+|continuousCleaning|Kontinuierliche Reinigung ein/aus|
+|doNotDisturb|Nicht-Stören-Modus ein/aus|
+|goToPosition|Diese Funktion erwartet x,y-Koordinaten und simuliert eine GoTo-Funktion|
 |pauseBeforeDockingChargingStation|Einmalig pausieren, bevor an der Ladestation angedockt wird|
 |pauseBeforeDockingIfWaterboxInstalled|Wenn der Wasserbehälter angebracht ist pausieren, bevor an der Ladestation angedockt wird|
 |pauseWhenEnteringSpotArea|Einmalig pausieren ,wenn die eingetragene SpotArea erreicht ist|
