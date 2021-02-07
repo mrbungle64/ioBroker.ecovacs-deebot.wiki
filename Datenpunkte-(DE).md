@@ -36,6 +36,11 @@
 |side_brush_reset|Reset der Seitenbürste|
 
 # control (Steuerungselemente)
+
+* Sämtliche Bereichsreinigungsfunktionen sind nur bei Modellen mit Laser- und Kamera-Navigation verfügbar
+* Edge- und Spot-Funktion sind nur bei den anderen Modellen verfügbar
+* Vereinfacht ausgedrückt: Der Funktionsumfang entspricht normalerweise dem, was auch in der Mobile App möglich ist
+
 |ID|Beschreibung|
 |-|-|
 |**charge**|Zur Ladestation fahren|
