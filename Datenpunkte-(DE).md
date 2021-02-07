@@ -1,7 +1,8 @@
 # Anmerkungen
 
-* Die Mehrzahl der Datenpunkte sind vom Modell anhängig.
-* In den Adapter Einstellungen kann man diverse (aber nicht alle) Datenpunkte aktivieren, falls nicht vorhanden.
+* Die Mehrzahl der Datenpunkte sind vom Modell anhängig
+* Die größte Wahrscheinlichkeit, dass alle bzw. alle möglichen Datenpunkte befüllt werden, hat man bei den [vollständig supporteten](https://github.com/mrbungle64/ioBroker.ecovacs-deebot#supported-models) Modellen.
+* In den Adapter Einstellungen kann man diverse (aber nicht alle) Datenpunkte aktivieren - falls nicht standardmäßig vorhanden.
 * Datenpunkte, welche bei jedem Modell vorhanden sind werden **fett** dargestellt. 
 * Datenpunkte bzw. dessen Ordner, welche dynamisch erzeugt werden (z.B. abhängig von den Bereichen) sind *kursiv* dargestellt 
 
@@ -21,6 +22,10 @@
 |totalTime|Dauer der Reinigungen in hh:mm:ss|
 
 # consumable (Zubehörnutzung)
+
+* Die Funktionen zum Zurücksetzen der Werte sind bisher nur bei den [vollständig supporteten](https://github.com/mrbungle64/ioBroker.ecovacs-deebot#supported-models) Modellen freigeschaltet
+* Nicht jedes Modell hat eine Hauptbürste
+
 |ID|Beschreibung|
 |-|-|
 |**filter**|Filter|
@@ -38,11 +43,13 @@
 |cleanSpeed|Saugkraft ändern|
 |customArea|Benutzerdefinierte Reinigung starten|
 |customArea_cleanings|Anzahl der Durchgänge bei Benutzerdef. Reinigung|
+|edge|Startet eine Rand-Reinigung|
 |pause|Pause|
 |playIamHere|"Ich bin hier" abspielen|
 |playSound|Sound abspielen|
 |relocate|Den Standort ändern|
 |resume|Fortsetzen (wenn pausiert)|
+|spot|Startet eine Spot-Reinigung|
 |spotArea|Bereichsreinigung starten|
 |spotArea_cleanings|Anzahl der Durchgänge bei Bereichsreinigung|
 |**stop**|Reinigung stoppen|
