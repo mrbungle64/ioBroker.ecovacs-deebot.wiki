@@ -3,7 +3,7 @@
 * Die Mehrzahl der Datenpunkte sind vom Modell anhängig. Die höchste Wahrscheinlichkeit, dass alle möglichen Datenpunkte befüllt werden, hat man bei den [vollständig supporteten](https://github.com/mrbungle64/ioBroker.ecovacs-deebot#supported-models) Modellen
 * In den Adapter Einstellungen kann man diverse (aber nicht alle) Datenpunkte aktivieren - falls nicht standardmäßig für das Modell vorhanden
 * Datenpunkte, welche bei jedem Modell vorhanden sind werden **fett** dargestellt
-* Datenpunkte bzw. dessen Ordner, welche dynamisch erzeugt werden (z.B. abhängig von den Bereichen) sind *kursiv* dargestellt
+* Datenpunkte bzw. dessen Ordner, welche dynamisch erzeugt werden (z.B. abhängig von den Bereichen der Karte) sind *kursiv* dargestellt
 
 # cleaninglog (Reinigungsprotokoll)
 
