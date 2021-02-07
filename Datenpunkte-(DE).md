@@ -38,7 +38,7 @@
 
 * Sämtliche Karten-/Bereichsreinigungsfunktionen sind nur bei Modellen mit Laser- und Kamera-Navigation verfügbar
 * Edge- und Spot-Funktion sind nur bei den anderen Modellen verfügbar (Random- bzw. Chaos-Navigation)
-* Vereinfacht ausgedrückt: Der Funktionsumfang entspricht normalerweise dem, was auch in der Mobile App möglich ist
+* Der Funktionsumfang entspricht normalerweise dem, was auch in der Mobile App möglich ist
 
 |ID|Beschreibung|
 |-|-|
