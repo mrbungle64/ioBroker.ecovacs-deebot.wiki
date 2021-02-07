@@ -108,7 +108,7 @@
 |-|-|
 |customArea_[timestamp]|Die Werte eines gespeicherten benutzerdefinierten Bereichs|
 
-## map.[MapMID].spotAreas.[spotAreaNumber] (Bereiche)
+## map.[MapMID].spotAreas.[spotAreaID] (Bereiche)
 |ID|Beschreibung|
 |-|-|
 |cleanSpotArea|Startet eine Reinigung des Bereichs|
@@ -118,7 +118,9 @@
 |spotAreaIsAvailable|Zeigt an, ob der Bereich (noch) gültig ist|
 |spotAreaName|Name des Bereichs|
 
-## map.[MapMID].virtualBoundaries (Virtuelle Grenzen)
+## map.[MapMID].virtualBoundaries.[virtualBoundaryID] (Virtuelle Grenzen)
 |ID|Beschreibung|
 |-|-|
-|||
+|virtualBoundaryCoordinates|Koordinaten der Virtuellen Bereichs|
+|virtualBoundaryID|ID des Virtuellen Bereichs|
+|virtualBoundaryType|Typ des Virtuellen Bereichs|
