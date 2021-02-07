@@ -94,24 +94,29 @@
 |deebotPosition|Position des Geräts (x,y,angle)|
 |deebotPositionCurrentSpotAreaID|ID der SpotArea in der sich das Gerät aktuell befindet|
 |deebotPositionCurrentSpotAreaName|Name der SpotArea in der sich das Gerät aktuell befindet|
-|deebotPositionIsInvalid||
+|deebotPositionIsInvalid|Zeigt an, ob die Position ungültig ist|
 |deebotPosition_angle|Ausrichtung des Geräts (360°)|
 |deebotPosition_x|Position des Geräts in der Karte (x-Koordinate)|
 |deebotPosition_y|Position des Geräts in der Karte (y-Koordinate)|
 |lastUsedCustomAreaValues|Werte der zuletzt durchgeführten Benutzdefinierten Reinigung|
 |lastUsedCustomAreaValues_rerun|Wiederholung der zuletzt durchgeführten Benutzdefinierten Reinigung|
 |lastUsedCustomAreaValues_save|Speichert den Wert des Datenpunkts "lastUsedCustomAreaValues" dauerhauft|
-|relocationState||
+|relocationState|Zeigt an, ob die Position neu bestimmt werden muss und währenddessen den Status|
 
 ## map.savedCustomAreas (gespeicherte Benutzerdefinierte Bereiche)
 |ID|Beschreibung|
 |-|-|
-|||
+|customArea_[timestamp]|Die Werte eines gespeicherten benutzerdefinierten Bereichs|
 
-## map.[MapMID].spotAreas (Bereiche)
+## map.[MapMID].spotAreas.[spotAreaNumber] (Bereiche)
 |ID|Beschreibung|
 |-|-|
-|||
+|cleanSpotArea|Startet eine Reinigung des Bereichs|
+|spotAreaBoundaries|Koordinaten der Grenzen des Bereichs|
+|spotAreaDeactivationTimestamp|Unix Timestamp wann der Bereich ungültig wurde|
+|spotAreaID|ID/Nummer des Bereichs|
+|spotAreaIsAvailable|Zeigt an, ob der Bereich (noch) gültig ist|
+|spotAreaName|Name des Bereichs|
 
 ## map.[MapMID].virtualBoundaries (Virtuelle Grenzen)
 |ID|Beschreibung|
