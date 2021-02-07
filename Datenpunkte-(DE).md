@@ -61,6 +61,9 @@
 |waterLevel|Wasserdurchflussrate ändern|
 
 ## control.extended (erweiterte Steuerungselemente)
+
+* Diese Funktionen müssen über den Punkt "Einige weitere experimentelle Features im control Kanal" freigeschaltet werden
+
 |ID|Beschreibung|
 |-|-|
 |continuousCleaning|Kontinuierliche Reinigung|
@@ -72,6 +75,9 @@
 |pauseWhenLeavingSpotArea|Einmalig pausieren wenn die eingetragene SpotArea verlassen wird|
 
 ## control.move (manuelle Steuerung)
+
+* Diese Funktionen müssen über den Punkt "Manuelles steuern (control.move)" freigeschaltet werden
+
 |ID|Beschreibung|
 |-|-|
 |backward|Rückwärts|
@@ -81,40 +87,46 @@
 |stop|Stop|
 
 # history
+
+* Diese Datenpunkte werden früher oder später verschoben oder ggf. abgelöst/entfernt
+
 |ID|Beschreibung|
 |-|-|
-|dateOfLastStartCharging|Zeitpunkt wann das letzte Mal ein Ladevorgang gestartet wurde|
-|dateOfLastStartCleaning|Zeitpunkt wann das letzte Mal ein Reinigungsvorgang gestartet wurde|
-|dateOfLastStateChange|Zeitpunkt wann das sich letzte Mal ein Status geändert hat|
-|timestampOfLastStartCharging|Unix Timestamp wann das letzte Mal ein Ladevorgang gestartet wurde|
-|timestampOfLastStartCleaning|Unix Timestamp wann das letzte Mal ein Reinigungsvorgang gestartet wurde|
-|timestampOfLastStateChange|Unix Timestamp wann das sich letzte Mal ein Status geändert |
+|**dateOfLastStartCharging**|Zeitpunkt wann das letzte Mal ein Ladevorgang gestartet wurde|
+|**dateOfLastStartCleaning**|Zeitpunkt wann das letzte Mal ein Reinigungsvorgang gestartet wurde|
+|**dateOfLastStateChange**|Zeitpunkt wann das sich letzte Mal ein Status geändert hat|
+|**timestampOfLastStartCharging**|Unix Timestamp wann das letzte Mal ein Ladevorgang gestartet wurde|
+|**timestampOfLastStartCleaning**|Unix Timestamp wann das letzte Mal ein Reinigungsvorgang gestartet wurde|
+|**timestampOfLastStateChange**|Unix Timestamp wann das sich letzte Mal ein Status geändert |
 
 # Info (diverse Informationen)
+
+* Ein Teil der Datenpunkte werden früher oder später verschoben. Dies ist mit einem Stern (*) vermerkt
+
 |ID|Beschreibung|
 |-|-|
 |**battery**|Akkustand in %|
-|**canvasModuleIsInstalled**|Zeigt an, ob mit der Library das Canvas Modul installiert wurde|
+|**canvasModuleIsInstalled** *|Zeigt an, ob mit der Library das Canvas Modul installiert wurde|
 |**chargestatus**|Von Ecovacs gemeldeter Ladestatus|
 |**cleanstatus**|Von Ecovacs gemeldeter Reinigungsstatus|
-|**communicationProtocol**|MQTT oder XMPP|
+|**communicationProtocol** *|MQTT oder XMPP|
 |**connection**|Verbindungsstatus vom Adapter|
-|**debugMessage**|Vorgesehen für Meldungen aus der Library|
-|**deviceClass**|Von Ecovacs vergebenes Kürzel für Modell|
-|**deviceImageURL**|URL zu einem Bild des Modells bei Ecovacs|
-|**deviceIs950type**|Zeigt an, ob das Modell ein 950er Typ ist|
+|**debugMessage** *|Vorgesehen für Meldungen aus der Library|
+|**deviceClass** *|Von Ecovacs vergebenes Kürzel für Modell|
+|**deviceImageURL** *|URL zu einem Bild des Modells bei Ecovacs|
+|**deviceIs950type** *|Zeigt an, ob das Modell ein 950er Typ ist|
 |**deviceModel**|Modellbezeichnung von Ecovacs|
 |**deviceName**|In der Mobile App vergebener Name für das Gerät|
-|**deviceStatus**|Vom Adapter erzeugter Betriebsstatus|
+|**deviceStatus** *|Vom Adapter erzeugter Betriebsstatus|
 |**error**|Ausgeschriebener Error Code|
 |**errorCode**|Numerischer Error Code|
-|ip|IP-Adresse vom Gerät|
-|mac|MAC-Adresse vom Gerät|
+|ip *|IP-Adresse vom Gerät|
+|mac *|MAC-Adresse vom Gerät|
 |sleepStatus|Zeigt an, ob das Gerät im Standby/Sleep-Modus ist|
 |**version**|Version des Adapters und der Library|
 |waterbox|Zeigt an, ob der Wasserbehälter angebracht ist|
-|wifiSSID|Name des verbundenen WLAN-Netzwerks|
-|wifiSignal|Signalstärke (RSSI-Pegel)|
+|wifiSSID *|Name des verbundenen WLAN-Netzwerks|
+|wifiSignal *|Signalstärke (RSSI-Pegel)|
 
 # Map (Karten-spezifische Informationen)
 |ID|Beschreibung|
