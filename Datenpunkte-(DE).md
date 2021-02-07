@@ -3,9 +3,13 @@
 * Die Mehrzahl der Datenpunkte sind vom Modell anhängig.
 * In den Adapter Einstellungen kann man diverse (aber nicht alle) Datenpunkte aktivieren, falls nicht vorhanden.
 * Datenpunkte, welche bei jedem Modell vorhanden sind werden **fett** dargestellt. 
-* Datenpunkte (bzw. dessen Ordner), welche dynamisch erzeugt werden sind *kursiv* dargestellt 
+* Datenpunkte bzw. dessen Ordner, welche dynamisch erzeugt werden (z.B. abhängig von den Bereichen) sind *kursiv* dargestellt 
 
 # cleaninglog (Reinigungsprotokoll)
+
+* Sollte der Channel "cleaninglog" nicht vorhanden sein kann dieser über die Einstellung "Zeige sämtliche Werte vom Reinigungsprotokoll (cleaninglog)" aktiviert werden
+* Wenn in der Mobile App die Reinigungsprotokolle abrufbar sind ist die Wahrscheinlichkeit hoch, dass alle Datenpunkte befüllt werden
+
 |ID|Beschreibung|
 |-|-|
 |last20Logs|Die Daten der letzten 20 Reinigungen im JSON-Format|
