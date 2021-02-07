@@ -1,8 +1,9 @@
 # Anmerkungen
 
+* Die Mehrzahl der Datenpunkte sind vom Modell anhängig.
+* In den Adapter Einstellungen kann man diverse (aber nicht alle) Datenpunkte aktivieren, falls nicht vorhanden.
 * Datenpunkte, welche bei jedem Modell vorhanden sind werden **fett** dargestellt. 
-
-Die meisten
+* Datenpunkte (bzw. dessen Ordner), welche dynamisch erzeugt werden sind *kursiv* dargestellt 
 
 # cleaninglog (Reinigungsprotokoll)
 |ID|Beschreibung|
@@ -122,21 +123,21 @@ Die meisten
 ## map.savedCustomAreas (gespeicherte Benutzerdefinierte Bereiche)
 |ID|Beschreibung|
 |-|-|
-|customArea_[timestamp]|Die Werte eines gespeicherten benutzerdefinierten Bereichs|
+|*customArea_[timestamp]*|Die Werte eines gespeicherten benutzerdefinierten Bereichs|
 
 ## map.[MapMID].spotAreas.[spotAreaID] (Bereiche)
 |ID|Beschreibung|
 |-|-|
-|cleanSpotArea|Startet eine Reinigung des Bereichs|
-|spotAreaBoundaries|Koordinaten der Grenzen des Bereichs|
-|spotAreaDeactivationTimestamp|Unix Timestamp wann der Bereich ungültig wurde|
-|spotAreaID|ID/Nummer des Bereichs|
-|spotAreaIsAvailable|Zeigt an, ob der Bereich (noch) gültig ist|
-|spotAreaName|Name des Bereichs|
+|_cleanSpotArea_|Startet eine Reinigung des Bereichs|
+|_spotAreaBoundaries_|Koordinaten der Grenzen des Bereichs|
+|_spotAreaDeactivationTimestamp_|Unix Timestamp wann der Bereich ungültig wurde|
+|_spotAreaID_|ID/Nummer des Bereichs|
+|_spotAreaIsAvailable_|Zeigt an, ob der Bereich (noch) gültig ist|
+|_spotAreaName_|Name des Bereichs|
 
 ## map.[MapMID].virtualBoundaries.[virtualBoundaryID] (Virtuelle Grenzen)
 |ID|Beschreibung|
 |-|-|
-|virtualBoundaryCoordinates|Koordinaten der Virtuellen Bereichs|
-|virtualBoundaryID|ID des Virtuellen Bereichs|
-|virtualBoundaryType|Typ des Virtuellen Bereichs|
+|_virtualBoundaryCoordinates_|Koordinaten der Virtuellen Bereichs|
+|_virtualBoundaryID_|ID des Virtuellen Bereichs|
+|_virtualBoundaryType_|Typ des Virtuellen Bereichs|
