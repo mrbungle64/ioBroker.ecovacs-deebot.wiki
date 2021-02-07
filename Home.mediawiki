@@ -1,10 +1,11 @@
 Table of contents
 
 * [[Models]]
-* [[Datenpunkte (DE)]]
+* States
+** [[Datenpunkte (DE)]]
 * [[Adapter configuration]]
 * [[FAQ]]
-* [[Technical documentation]]
+* Technical documentation
 ** [[Technical documentation#Library|Library]]
 ** [[Technical documentation#Controls|Controls]]
 ** [[Technical documentation#Infos|Infos]]
