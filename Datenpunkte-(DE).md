@@ -44,16 +44,17 @@
 |**charge**|Zur Ladestation fahren|
 |**clean**|Automatikreinigung starten|
 |cleanSpeed|Saugkraft ändern|
-|customArea|Benutzerdefinierte Reinigung starten|
+|customArea|Benutzerdefinierte Reinigung für den angegebenen Bereich starten (Koordinaten x1,y1,x2,y2)|
 |customArea_cleanings|Anzahl der Durchgänge bei Benutzerdef. Reinigung|
 |edge|Startet eine Rand-Reinigung|
 |pause|Pause|
 |playIamHere|"Ich bin hier" abspielen|
-|playSound|Sound abspielen|
+|playSound|Sound/Melodie abspielen|
 |relocate|Den Standort ändern|
 |resume|Fortsetzen (wenn pausiert)|
 |spot|Startet eine Spot-Reinigung|
-|spotArea|Bereichsreinigung starten|
+|spotArea|Bereichsreinigung für den/die angegebenen Bereich(e) starten (komma-separiert)|
+|*spotArea_[spotAreaID]*|Bereichsreinigung für diesen Bereich starten|
 |spotArea_cleanings|Anzahl der Durchgänge bei Bereichsreinigung|
 |**stop**|Reinigung stoppen|
 |waterLevel|Wasserdurchflussrate ändern|
