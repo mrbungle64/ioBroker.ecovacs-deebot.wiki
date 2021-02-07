@@ -5,10 +5,3 @@ Table of contents
 ** [[Datenpunkte (DE)]]
 * [[Adapter configuration]]
 * [[FAQ]]
-* Technical documentation
-** [[Technical documentation#Library|Library]]
-** [[Technical documentation#Controls|Controls]]
-** [[Technical documentation#Infos|Infos]]
-** [[Technical documentation#Events|Events]]
-* [[Feature requests]]
-* [[Roadmap]]
