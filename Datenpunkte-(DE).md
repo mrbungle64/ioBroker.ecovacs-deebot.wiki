@@ -8,7 +8,6 @@
 # cleaninglog (Reinigungsprotokoll)
 
 * Sollte der Channel "cleaninglog" nicht vorhanden sein kann dieser über die Einstellung "Zeige sämtliche Werte vom Reinigungsprotokoll (cleaninglog)" aktiviert werden
-* Wenn in der Mobile App die Reinigungsprotokolle abrufbar sind ist die Wahrscheinlichkeit hoch, dass alle Datenpunkte befüllt werden
 
 |ID|Beschreibung|
 |-|-|
