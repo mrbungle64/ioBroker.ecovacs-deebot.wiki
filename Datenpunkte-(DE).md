@@ -43,7 +43,7 @@
 |-|-|
 |**charge**|Zur Ladestation fahren|
 |**clean**|Automatikreinigung starten|
-|cleanSpeed|Saugkraft ändern|
+|cleanSpeed|Saugkraft abfragen und ändern|
 |customArea|Benutzerdefinierte Reinigung für den angegebenen Bereich starten (Koordinaten x1,y1,x2,y2)|
 |customArea_cleanings|Anzahl der Durchgänge bei Benutzerdef. Reinigung|
 |edge|Startet eine Rand-Reinigung|
@@ -57,7 +57,7 @@
 |*spotArea_[spotAreaID]*|Bereichsreinigung für diesen Bereich starten|
 |spotArea_cleanings|Anzahl der Durchgänge bei Bereichsreinigung|
 |**stop**|Reinigung stoppen|
-|waterLevel|Wasserdurchflussrate ändern|
+|waterLevel|Wasserdurchflussrate abfragen und ändern|
 
 ## control.extended (erweiterte Steuerungselemente)
 
