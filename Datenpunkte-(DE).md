@@ -37,7 +37,7 @@
 
 # control (Steuerungselemente)
 
-* Sämtliche Bereichsreinigungsfunktionen sind nur bei Modellen mit Laser- und Kamera-Navigation verfügbar
+* Sämtliche Karten-/Bereichsreinigungsfunktionen sind nur bei Modellen mit Laser- und Kamera-Navigation verfügbar
 * Edge- und Spot-Funktion sind nur bei den anderen Modellen verfügbar
 * Vereinfacht ausgedrückt: Der Funktionsumfang entspricht normalerweise dem, was auch in der Mobile App möglich ist
 
@@ -129,6 +129,9 @@
 |wifiSignal *|Signalstärke (RSSI-Pegel)|
 
 # Map (Karten-spezifische Informationen)
+
+* Diese Datenpunkte sind nur bei Modellen mit Laser- und Kamera-Navigation verfügbar
+
 |ID|Beschreibung|
 |-|-|
 |chargePosition|Position wenn es lädt (x,y,angle)|
