@@ -1,6 +1,7 @@
 ## cleaninglog (Reinigungsprotokoll)
 
 * Sollte der Channel "cleaninglog" nicht vorhanden sein kann dieser über die Einstellung "Zeige sämtliche Werte vom Reinigungsprotokoll (cleaninglog)" aktiviert werden
+* Die "lastCleaning..." Datenpunkte sind nur bei Modellen mit Laser- und Kamera-Navigation verfügbar
 
 |ID|Beschreibung|
 |-|-|
