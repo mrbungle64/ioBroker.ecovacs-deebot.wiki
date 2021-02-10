@@ -1,14 +1,17 @@
 ## cleaninglog
 
+* If the channel "cleaninglog" is not available, it can be activated via the setting "Display various cleaninglog values (cleaninglog)"
+* The "lastCleaning..." states are only available on models with laser and camera navigation
+
 |ID|description|
 |-|-|
-|last20Logs||
-|lastCleaningMapImageURL||
-|lastCleaningTimestamp||
-|totalNumber||
-|totalSeconds||
-|totalSquareMeters||
-|totalTime||
+|last20Logs|The data of the last 20 cleanings in JSON format|
+|lastCleaningMapImageURL|URL to the map of the last cleaning|
+|lastCleaningTimestamp|Unix timestamp of the last cleaning|
+|totalNumber|Total number of cleanings|
+|totalSeconds|Duration of cleaning in seconds|
+|totalSquareMeters|Cleaned area (m2)|
+|totalTime|Duration of cleaning (hh:mm:ss)|
 
 ## consumable
 
