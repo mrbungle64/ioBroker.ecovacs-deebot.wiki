@@ -50,23 +50,23 @@
 
 |ID|description|
 |-|-|
-|continuousCleaning||
-|doNotDisturb||
-|goToPosition||
-|pauseBeforeDockingChargingStation||
-|pauseBeforeDockingIfWaterboxInstalled||
-|pauseWhenEnteringSpotArea||
-|pauseWhenLeavingSpotArea||
+|continuousCleaning|Continuous cleaning mode on/off|
+|doNotDisturb|Do not disturb mode on/off|
+|goToPosition|Go to position function|
+|pauseBeforeDockingChargingStation|Pause once before docking charging station|
+|pauseBeforeDockingIfWaterboxInstalled|Pause always before docking if waterbox is installed|
+|pauseWhenEnteringSpotArea|Pause when entering the specified spot area|
+|pauseWhenLeavingSpotArea|Pause when leving the specified spot area|
 
 ### control.move
 
 |ID|description|
 |-|-|
-|backward|move backward|
-|forward|move forward|
-|left|move left|
-|right|move right|
-|stop|stop|
+|backward|Move backward|
+|forward|Move forward|
+|left|Move left|
+|right|Move right|
+|stop|Stop|
 
 ## history
 
