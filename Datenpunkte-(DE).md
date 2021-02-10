@@ -19,11 +19,11 @@
 
 |ID|Beschreibung|
 |-|-|
-|**filter**|Verbleibend in Prozent für den Filter|
+|**filter**|Verbleibend für den Filter (%)|
 |filter_reset|Reset der Filter|
-|main_brush|Verbleibend in Prozent für die Hauptbürste|
+|main_brush|Verbleibend für die Hauptbürste (%)|
 |main_brush_reset|Reset der Hauptbürste|
-|**side_brush**|Verbleibend in Prozent für die Seitenbürste|
+|**side_brush**|Verbleibend für die Seitenbürste (%)|
 |side_brush_reset|Reset der Seitenbürste|
 
 ## control (Steuerungselemente)
