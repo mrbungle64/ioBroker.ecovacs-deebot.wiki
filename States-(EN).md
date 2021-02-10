@@ -17,12 +17,12 @@
 
 |ID|description|
 |-|-|
-|**filter**||
-|filter_reset||
-|main_brush||
-|main_brush_reset||
-|**side_brush**||
-|side_brush_reset||
+|**filter**|Remaining duration for the filter (%)|
+|filter_reset|Reset filter|
+|main_brush|Remaining duration for the main brush (%)|
+|main_brush_reset|Reset main brush|
+|**side_brush**|Remaining duration for the side brush (%)|
+|side_brush_reset|Reset side brush|
 
 ## control
 
