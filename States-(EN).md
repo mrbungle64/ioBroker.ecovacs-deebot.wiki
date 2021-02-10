@@ -28,23 +28,23 @@
 
 |ID|description|
 |-|-|
-|**charge**||
-|**clean**||
-|cleanSpeed||
-|customArea||
-|customArea_cleanings||
-|edge||
-|pause||
-|playIamHere||
-|playSound||
-|relocate||
-|resume||
-|spot||
-|spotArea||
-|*spotArea_[spotAreaID]*||
-|spotArea_cleanings||
-|**stop**||
-|waterLevel||
+|**charge**|Return to the charging station|
+|**clean**|Start automatic cleaning|
+|cleanSpeed|Cleaning power|
+|customArea|Start user-defined cleaning for the specified area (coordinates x1,y1,x2,y2)|
+|customArea_cleanings|Number cleanings for the specified area|
+|edge|Start edge cleaning|
+|pause|Pauses the cleaning|
+|playIamHere|Play "I am here"|
+|playSound|Play a sound|
+|relocate|Change the location|
+|resume|Resume the cleaning|
+|spot|Start spot cleaning|
+|spotArea|Start area cleaning for the specified area(s) (comma-separated)|
+|*spotArea_[spotAreaID]*|Start area cleaning for this area|
+|spotArea_cleanings|Number cleanings for the specified area(s)|
+|**stop**|Stop the cleaning|
+|waterLevel|Water flow rate|
 
 ### control.extended
 
