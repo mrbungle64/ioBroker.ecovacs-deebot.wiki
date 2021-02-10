@@ -62,22 +62,22 @@
 
 |ID|description|
 |-|-|
-|backward|Rückwärts|
-|forward|Vorwärts|
-|left|Links|
-|right|Rechts|
-|stop|Stop|
+|backward|move backward|
+|forward|move forward|
+|left|move left|
+|right|move right|
+|stop|stop|
 
 ## history
 
 |ID|description|
 |-|-|
-|**dateOfLastStartCharging**||
-|**dateOfLastStartCleaning**||
-|**dateOfLastStateChange**||
-|**timestampOfLastStartCharging**||
-|**timestampOfLastStartCleaning**||
-|**timestampOfLastStateChange**||
+|**dateOfLastStartCharging**|Date and time of the last charge start|
+|**dateOfLastStartCleaning**|Date and time of the last clean start|
+|**dateOfLastStateChange**|Date and time of the last state change|
+|**timestampOfLastStartCharging**|Unix timestamp of the last charge start|
+|**timestampOfLastStartCleaning**|Unix timestamp of the last clean start|
+|**timestampOfLastStateChange**|Unix timestamp of the last state change|
 
 ## info
 
