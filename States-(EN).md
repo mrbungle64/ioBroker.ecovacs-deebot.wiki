@@ -83,28 +83,28 @@
 
 |ID|description|
 |-|-|
-|**battery**||
-|**canvasModuleIsInstalled** *||
-|**chargestatus**||
-|**cleanstatus**||
-|**communicationProtocol** *||
-|**connection**||
-|**debugMessage** *||
-|**deviceClass** *||
-|**deviceImageURL** *||
-|**deviceIs950type** *||
-|**deviceModel**||
-|**deviceName**||
-|**deviceStatus** *||
-|**error**||
-|**errorCode**||
-|ip *||
-|mac *||
-|sleepStatus||
-|**version**||
-|waterbox||
-|wifiSSID *||
-|wifiSignal *||
+|**battery**|Remaining battery (%)|
+|**canvasModuleIsInstalled** *|Shows if the canvas module is installed|
+|**chargestatus**|The charge status|
+|**cleanstatus**|The clean status|
+|**communicationProtocol** *|Shows if the MQTT or XMPP protocol is used|
+|**connection**|The connection status|
+|**debugMessage** *|Debug message|
+|**deviceClass** *|The Ecovacs device class|
+|**deviceImageURL** *|URL to an image for the Deebot model|
+|**deviceIs950type** *|Shows if the device a 950 type model|
+|**deviceModel**|The name of the Deebot model|
+|**deviceName**|The nick name of the device|
+|**deviceStatus** *|The device status|
+|**error**|Error message|
+|**errorCode**|Error code|
+|ip *|IP address of the device|
+|mac *|MAC address of the device|
+|sleepStatus|Shows if the device is in sleep mode|
+|**version**|The version of the adapter and the version the library|
+|waterbox|Shows if the waterbox is installed|
+|wifiSSID *|The WiFi SSID|
+|wifiSignal *|The signal strength (RSSI)|
 
 ## map
 
