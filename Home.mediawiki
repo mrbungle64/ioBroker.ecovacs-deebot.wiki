@@ -1,6 +1,6 @@
 Table of contents
 
-* States
-** [[Datenpunkte (DE)]]
+* [[States (EN)]]
+* [[Datenpunkte (DE)]]
 * [[Adapter configuration]]
 * [[FAQ]]
