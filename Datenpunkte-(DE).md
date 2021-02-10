@@ -39,7 +39,7 @@
 |customArea|Benutzerdefinierte Reinigung für den angegebenen Bereich starten (Koordinaten x1,y1,x2,y2)|
 |customArea_cleanings|Anzahl der Durchgänge bei Benutzerdef. Reinigung|
 |edge|Startet eine Rand-Reinigung|
-|pause|Pause|
+|pause|Pausiert die Reinigung|
 |playIamHere|"Ich bin hier" abspielen|
 |playSound|Sound/Melodie abspielen|
 |relocate|Den Standort ändern|
