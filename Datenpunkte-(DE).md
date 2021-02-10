@@ -10,8 +10,8 @@
 |lastCleaningTimestamp|Unix Timestamp der letzten Reinigung|
 |totalNumber|Anzahl der Reinigungen gesamt|
 |totalSeconds|Dauer der Reinigungen in Sekunden|
-|totalSquareMeters|Gereinigter Bereich in m2|
-|totalTime|Dauer der Reinigungen in hh:mm:ss|
+|totalSquareMeters|Gereinigter Bereich (m2)|
+|totalTime|Dauer der Reinigungen (hh:mm:ss)|
 
 ## consumable (Zubehörnutzung)
 
@@ -101,7 +101,7 @@
 |**canvasModuleIsInstalled** *|Zeigt an, ob mit der Library das Canvas Modul installiert wurde|
 |**chargestatus**|Von Ecovacs gemeldeter Ladestatus|
 |**cleanstatus**|Von Ecovacs gemeldeter Reinigungsstatus|
-|**communicationProtocol** *|MQTT oder XMPP|
+|**communicationProtocol** *|Zeigt an, ob das MQTT- oder XMPP-Protokoll verwendet wird|
 |**connection**|Verbindungsstatus vom Adapter|
 |**debugMessage** *|Vorgesehen für Meldungen aus der Library|
 |**deviceClass** *|Von Ecovacs vergebenes Kürzel für Modell|
