@@ -16,7 +16,6 @@
 ## consumable (Zubehörnutzung)
 
 * Die Funktionen zum Zurücksetzen der Werte sind bisher nur bei den [vollständig supporteten](https://github.com/mrbungle64/ioBroker.ecovacs-deebot#supported-models) Modellen freigeschaltet
-* Nicht jedes Modell hat eine Hauptbürste
 
 |ID|Beschreibung|
 |-|-|
@@ -30,8 +29,7 @@
 ## control (Steuerungselemente)
 
 * Sämtliche Karten-/Bereichsreinigungsfunktionen sind nur bei Modellen mit Laser- und Kamera-Navigation verfügbar
-* Edge- und Spot-Funktion sind nur bei den anderen Modellen verfügbar (Random- bzw. Chaos-Navigation)
-* Der Funktionsumfang entspricht normalerweise dem, was auch in der Mobile App möglich ist
+* Edge- und Spot-Funktion sind nur bei den anderen Modellen verfügbar (Random- bzw. "Chaos"-Navigation)
 
 |ID|Beschreibung|
 |-|-|
@@ -70,6 +68,7 @@
 ### control.move (manuelle Steuerung)
 
 * Diese Funktionen müssen über den Punkt "Manuelles steuern (control.move)" freigeschaltet werden
+* Mit diesen Buttons lässt sich keine Fernbedienung simulieren. In wenigen Einzelfällen könnte es aber einen praktischen Nutzen bieten
 
 |ID|Beschreibung|
 |-|-|
@@ -81,7 +80,7 @@
 
 ## history
 
-* Diese Datenpunkte werden früher oder später verschoben oder ggf. abgelöst/entfernt
+* Die Datenpunkte unter "history" werden früher oder später verschoben oder ggf. abgelöst/entfernt
 
 |ID|Beschreibung|
 |-|-|
@@ -92,9 +91,9 @@
 |**timestampOfLastStartCleaning**|Unix Timestamp wann das letzte Mal ein Reinigungsvorgang gestartet wurde|
 |**timestampOfLastStateChange**|Unix Timestamp wann das sich letzte Mal ein Status geändert |
 
-## Info (diverse Informationen)
+## info (diverse Informationen)
 
-* Ein Teil der Datenpunkte werden früher oder später verschoben. Dies ist mit einem Stern (*) vermerkt
+* Ein Teil der Datenpunkte unter "info" werden früher oder später verschoben. Dies ist mit einem Stern (*) vermerkt
 
 |ID|Beschreibung|
 |-|-|
@@ -121,9 +120,9 @@
 |wifiSSID *|Name des verbundenen WLAN-Netzwerks|
 |wifiSignal *|Signalstärke (RSSI-Pegel)|
 
-## Map (Karten-spezifische Informationen)
+## map (Karten-spezifische Informationen)
 
-* Diese Datenpunkte sind nur bei Modellen mit Laser- und Kamera-Navigation verfügbar
+* Alle Datenpunkte unter "map" sind nur bei Modellen mit Laser- oder Kamera-Navigation verfügbar
 
 |ID|Beschreibung|
 |-|-|
