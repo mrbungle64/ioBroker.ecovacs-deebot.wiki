@@ -1,11 +1,4 @@
-# Anmerkungen
-
-* Die Mehrzahl der Datenpunkte sind vom Modell anhängig. Die höchste Wahrscheinlichkeit, dass alle möglichen Datenpunkte befüllt werden, hat man bei den [vollständig supporteten](https://github.com/mrbungle64/ioBroker.ecovacs-deebot#supported-models) Modellen
-* In den Adapter Einstellungen kann man diverse (aber nicht alle) Datenpunkte aktivieren - falls nicht standardmäßig für das Modell vorhanden
-* Datenpunkte, welche bei jedem Modell vorhanden sind werden **fett** dargestellt
-* Datenpunkte bzw. dessen Ordner, welche dynamisch erzeugt werden (z.B. abhängig von den Bereichen der Karte) sind *kursiv* dargestellt
-
-# cleaninglog (Reinigungsprotokoll)
+## cleaninglog (Reinigungsprotokoll)
 
 * Sollte der Channel "cleaninglog" nicht vorhanden sein kann dieser über die Einstellung "Zeige sämtliche Werte vom Reinigungsprotokoll (cleaninglog)" aktiviert werden
 
@@ -19,7 +12,7 @@
 |totalSquareMeters|Gereinigter Bereich in m2|
 |totalTime|Dauer der Reinigungen in hh:mm:ss|
 
-# consumable (Zubehörnutzung)
+## consumable (Zubehörnutzung)
 
 * Die Funktionen zum Zurücksetzen der Werte sind bisher nur bei den [vollständig supporteten](https://github.com/mrbungle64/ioBroker.ecovacs-deebot#supported-models) Modellen freigeschaltet
 * Nicht jedes Modell hat eine Hauptbürste
@@ -33,7 +26,7 @@
 |**side_brush**|Seitenbürste|
 |side_brush_reset|Reset der Seitenbürste|
 
-# control (Steuerungselemente)
+## control (Steuerungselemente)
 
 * Sämtliche Karten-/Bereichsreinigungsfunktionen sind nur bei Modellen mit Laser- und Kamera-Navigation verfügbar
 * Edge- und Spot-Funktion sind nur bei den anderen Modellen verfügbar (Random- bzw. Chaos-Navigation)
@@ -59,7 +52,7 @@
 |**stop**|Reinigung stoppen|
 |waterLevel|Wasserdurchflussrate abfragen und ändern|
 
-## control.extended (erweiterte Steuerungselemente)
+### control.extended (erweiterte Steuerungselemente)
 
 * Diese Funktionen müssen über den Punkt "Einige weitere experimentelle Features im control Kanal" freigeschaltet werden
 
@@ -73,7 +66,7 @@
 |pauseWhenEnteringSpotArea|Einmalig pausieren ,wenn die eingetragene SpotArea erreicht ist|
 |pauseWhenLeavingSpotArea|Einmalig pausieren, wenn die eingetragene SpotArea verlassen wird|
 
-## control.move (manuelle Steuerung)
+### control.move (manuelle Steuerung)
 
 * Diese Funktionen müssen über den Punkt "Manuelles steuern (control.move)" freigeschaltet werden
 
@@ -85,7 +78,7 @@
 |right|Rechts|
 |stop|Stop|
 
-# history
+## history
 
 * Diese Datenpunkte werden früher oder später verschoben oder ggf. abgelöst/entfernt
 
@@ -98,7 +91,7 @@
 |**timestampOfLastStartCleaning**|Unix Timestamp wann das letzte Mal ein Reinigungsvorgang gestartet wurde|
 |**timestampOfLastStateChange**|Unix Timestamp wann das sich letzte Mal ein Status geändert |
 
-# Info (diverse Informationen)
+## Info (diverse Informationen)
 
 * Ein Teil der Datenpunkte werden früher oder später verschoben. Dies ist mit einem Stern (*) vermerkt
 
@@ -127,7 +120,7 @@
 |wifiSSID *|Name des verbundenen WLAN-Netzwerks|
 |wifiSignal *|Signalstärke (RSSI-Pegel)|
 
-# Map (Karten-spezifische Informationen)
+## Map (Karten-spezifische Informationen)
 
 * Diese Datenpunkte sind nur bei Modellen mit Laser- und Kamera-Navigation verfügbar
 
@@ -150,12 +143,12 @@
 |lastUsedCustomAreaValues_save|Speichert den Wert des Datenpunkts "lastUsedCustomAreaValues" dauerhauft|
 |relocationState|Zeigt an, ob die Position neu bestimmt werden muss und währenddessen den Status|
 
-## map.savedCustomAreas (gespeicherte Benutzerdefinierte Bereiche)
+### map.savedCustomAreas (gespeicherte Benutzerdefinierte Bereiche)
 |ID|Beschreibung|
 |-|-|
 |*customArea_[timestamp]*|Die Werte eines gespeicherten benutzerdefinierten Bereichs|
 
-## map.[MapMID].spotAreas.[spotAreaID] (Bereiche)
+### map.[MapMID].spotAreas.[spotAreaID] (Bereiche)
 |ID|Beschreibung|
 |-|-|
 |_cleanSpotArea_|Startet eine Reinigung des Bereichs|
@@ -165,9 +158,16 @@
 |_spotAreaIsAvailable_|Zeigt an, ob der Bereich (noch) gültig ist|
 |_spotAreaName_|Name des Bereichs|
 
-## map.[MapMID].virtualBoundaries.[virtualBoundaryID] (Virtuelle Grenzen)
+### map.[MapMID].virtualBoundaries.[virtualBoundaryID] (Virtuelle Grenzen)
 |ID|Beschreibung|
 |-|-|
 |_virtualBoundaryCoordinates_|Koordinaten der Virtuellen Bereichs|
 |_virtualBoundaryID_|ID des Virtuellen Bereichs|
 |_virtualBoundaryType_|Typ des Virtuellen Bereichs|
+
+## Anmerkungen
+
+* Die Mehrzahl der Datenpunkte sind vom Modell anhängig. Die höchste Wahrscheinlichkeit, dass im vollem Umfang die Datenpunkte befüllt werden, hat man bei den [vollständig supporteten](https://github.com/mrbungle64/ioBroker.ecovacs-deebot#supported-models) Modellen
+* In den Adapter Einstellungen kann man diverse (aber nicht alle) Datenpunkte aktivieren - falls nicht standardmäßig für das Modell vorhanden
+* Datenpunkte, welche bei jedem Modell vorhanden sind werden **fett** dargestellt
+* Datenpunkte bzw. dessen Ordner, welche dynamisch erzeugt werden (z.B. abhängig von den Bereichen der Karte) sind *kursiv* dargestellt
