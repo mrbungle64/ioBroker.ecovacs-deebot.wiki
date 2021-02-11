@@ -9,9 +9,9 @@
 |lastCleaningMapImageURL|URL zur Karte der letzten Reinigung|
 |lastCleaningTimestamp|Unix Timestamp der letzten Reinigung|
 |totalNumber|Anzahl der Reinigungen gesamt|
-|totalSeconds|Dauer der Reinigungen in Sekunden|
+|totalSeconds|Dauer der Reinigungen (Sekunden)|
 |totalSquareMeters|Gereinigter Bereich (m2)|
-|totalTime|Dauer der Reinigungen (hh:mm:ss)|
+|totalTime|Dauer der Reinigungen gesamt (hh:mm:ss)|
 
 ## consumable (Zubehörnutzung)
 
@@ -167,7 +167,7 @@
 
 ## Anmerkungen
 
-* Die Mehrzahl der Datenpunkte sind vom Modell anhängig. Die höchste Wahrscheinlichkeit, dass im vollem Umfang die Datenpunkte befüllt werden, hat man bei den [vollständig supporteten](https://github.com/mrbungle64/ioBroker.ecovacs-deebot#supported-models) Modellen
+* Die Mehrzahl der Datenpunkte sind vom Modell abhängig. Die höchste Wahrscheinlichkeit, dass im vollem Umfang die Datenpunkte befüllt werden, hat man bei den [vollständig supporteten](https://github.com/mrbungle64/ioBroker.ecovacs-deebot#supported-models) Modellen
 * In den Adapter Einstellungen kann man diverse (aber nicht alle) Datenpunkte aktivieren - falls nicht standardmäßig für das Modell vorhanden
 * Datenpunkte, welche bei jedem Modell vorhanden sind werden **fett** dargestellt
 * Datenpunkte bzw. dessen Ordner, welche dynamisch erzeugt werden (z.B. abhängig von den Bereichen der Karte) sind *kursiv* dargestellt
