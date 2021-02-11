@@ -9,7 +9,7 @@
 |lastCleaningMapImageURL|URL zur Karte der letzten Reinigung|
 |lastCleaningTimestamp|Unix Timestamp der letzten Reinigung|
 |totalNumber|Anzahl der Reinigungen gesamt|
-|totalSeconds|Dauer der Reinigungen (Sekunden)|
+|totalSeconds|Dauer der Reinigungen gesamt (Sekunden)|
 |totalSquareMeters|Gereinigter Bereich (m2)|
 |totalTime|Dauer der Reinigungen gesamt (hh:mm:ss)|
 
