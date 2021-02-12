@@ -1,3 +1,3 @@
 ## Known issues
-* #69: the states cleaninglog.last20Logs, cleaninglog.lastCleaningTimestamp and cleaninglog.lastCleaningMapImageURL are empty or not updated. The state info.debugMessage shows {"resultCode":"0","resultCodeMessage":"ok","resultData":{"ret":"ok","logs":[]}}: ecovacs seem to have changed the API calls for retrieving the logs for some devices. An alternative call can be configured in the instance config only retrieves the timestamp and imageURL but shows no better results (older log). In addition log images are sometimes incomplete (but same as in the app).
+
 * After putting the bot to another floor and directly starting a spotArea/customArea cleaning, the bot does an auto clean instead. Workaround: If the map.relocationState is "required" start a relocate from the adapter, wait for the relocationState to change to "ok", then start the cleaning (feature for queueing to handle this automatically is open)
