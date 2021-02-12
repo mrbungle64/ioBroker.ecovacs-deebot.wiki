@@ -16,21 +16,21 @@
 | Pause function (control.pause) | Enable/disable pause function |
 | Resume function (control.resume) | Enable/disable pause function |
 | Play a sound for locating the device (control.playSound) | Enable/disable function for playing a sound |
-| Voice report for locating the device (control.playIamHere) | Enable/disable 'I am here' function |
+| Voice report for locating the device (control.playIamHere) | Enable/disable "I am here" function |
 
 ### Experimental
 
 | name | description |
 | --- | --- |
-| Display various cleaninglog values (cleaninglog) | - |
-| Display dustbox status (info.dustbox) | - |
-| Manually moving around (control.move) | - |
-| Number of spot area cleanings (control.spotArea_cleanings) | - |
-| Some further experimental features in the "control" channel | - |
-| Create states for virtual boundaries | - |
-| Synchronize spotArea buttons in the "control" channel | - |
-| language for spot area names (OZMO 920/950/T8) | - |
-| Area size for "pauseBeforeDockingChargingStation" | - |
+| Display various cleaninglog values (cleaninglog) | Enable/disable "cleaninglog" channel |
+| Display dustbox status (info.dustbox) | Enable/disable dustbox status (not available on many devices) |
+| Manually moving around (control.move) | Enable/disable "control.move" channel |
+| Number of spot area cleanings (control.spotArea_cleanings) | Enable/disable state for number of spot area cleanings |
+| Some further experimental features in the "control" channel | Enable/disable "control.exntended" channel |
+| Create states for virtual boundaries | Enable/disable virtual boundaries (currently read only) |
+| Synchronize spotArea buttons in the "control" channel | Enable/disable synchronization of spotArea buttons |
+| Language for spot area names (OZMO 920/950/T8) | Set language for spot area names (OZMO 920/950/T8 only) |
+| Area size for "pauseBeforeDockingChargingStation" | Adjust area size for e.g. "pauseBeforeDockingChargingStation" function |
 
 #### Possbile values
 
