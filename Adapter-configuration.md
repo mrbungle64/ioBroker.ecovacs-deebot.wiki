@@ -48,5 +48,5 @@ These functions are either experimental or activating the function for an unsupp
 | --- | --- |
 | Polling interval (seconds) | - |
 | Suppress "unknown" value for "map.deebotPositionCurrentSpotAreaID" state | - |
-| Enable workaround for [weird battery values](https://github.com/mrbungle64/ioBroker.ecovacs-deebot/issues/34) | - |
+| Enable workaround for [weird battery values](https://github.com/mrbungle64/ioBroker.ecovacs-deebot/issues/34) (e.g. on Deebot 900/901) | - |
 | Use alternative API call for lastCleaningMapImageURL and lastCleaningTimestamp (Ozmo 920/950) | - |
