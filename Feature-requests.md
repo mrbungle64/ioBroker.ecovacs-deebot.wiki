@@ -3,10 +3,8 @@
 |Management for clean logs|save more than the delivered last 20 logs, download map images to disk|8 / 7|||
 |Autom. reconnect|Automatically reconnect if connection lost|9|||
 |bot offline status|detect if bot is offline and retrieve last known position image & timestamp|7 / 8|||
-|Compact mode|Compact mode support|8||ready for testing|
 |Area specific values|Implement opportunity to set different cleaning power and water level for areas|6|||
 |Deactivate/reactivate zones|Implement deactivation/reactivation of virtual walls, no mopping zones (setting map elements)|8|||
-|Save areas|Implement opportunity to save the last used custom area values|8|x|ready for testing|
 |Live map|Implement live map incl. the position of bot and charger|3|||
 |Display schedules|Prepare schedules (e.g. to display in VIS)|5|||
 |Edit Schedules|Implement opportunity to edit schedules|4|||
@@ -22,3 +20,5 @@
 |Display area values|Display custom area values when triggered from App||implemented|
 |Move commands|Implement move commands||implemented|
 |Display clean logs|Prepare clean logs (e.g. to display in VIS)||implemented / experimental|
+|Compact mode|Compact mode support|
+|Save areas|Implement opportunity to save the last used custom area values|
