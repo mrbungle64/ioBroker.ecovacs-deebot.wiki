@@ -15,10 +15,10 @@
 |Automated testing|Extend and improve automated tests|7|||
 
 ## Already implemented
-|Request|Short description|Priotity|Status|
-|-|-|-|-|
-|Display area values|Display custom area values when triggered from App||implemented|
-|Move commands|Implement move commands||implemented|
-|Display clean logs|Prepare clean logs (e.g. to display in VIS)||implemented / experimental|
-|Compact mode|Compact mode support|
-|Save areas|Implement opportunity to save the last used custom area values|
+|Request|Short description|Status|
+|-|-|-|
+|Display area values|Display custom area values when triggered from App|implemented|
+|Move commands|Implement move commands|implemented|
+|Display clean logs|Prepare clean logs (e.g. to display in VIS)|implemented|
+|Compact mode|Compact mode support|implemented|
+|Save areas|Implement opportunity to save the last used custom area values|implemented|
