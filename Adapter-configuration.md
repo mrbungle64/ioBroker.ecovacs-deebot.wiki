@@ -9,19 +9,30 @@
 | Country code (continent) | Selection of pre-defined country codes (incl. continent) |
 | Device number | Selection for the current instance if you use multiple devices |
 
+### Standard functions
+
+| name | description |
+| --- | --- |
+| Pause function (control.pause) | - |
+| Resume function (control.resume) | - |
+| Play a sound for locating the device (control.playSound) | - |
+| Voice report for locating the device (control.playIamHere) | - |
+
 ### Experimental
 
 These functions are either experimental or activating the function for an unsupported model is experimental.
 
 | name | description |
 | --- | --- |
-| - | Pause function |
-| - | Resume function |
-| - | Display various cleaninglog values |
-| - | Display dustbox status |
-| - | Play a sound for locating the device |
-| - | Voice report for locating the device |
-| - | Manually moving around |
+| Display various cleaninglog values (cleaninglog) | - |
+| Display dustbox status (info.dustbox) | - |
+| Manually moving around (control.move) | - |
+| Number of spot area cleanings (control.spotArea_cleanings) | - |
+| Some further experimental features in the "control" channel | - |
+| Create states for virtual boundaries | - |
+| Synchronize spotArea buttons in the "control" channel | - |
+| language for spot area names (OZMO 920/950/T8) | - |
+| Area size for "pauseBeforeDockingChargingStation" | - |
 
 #### Possbile values
 
@@ -35,8 +46,7 @@ These functions are either experimental or activating the function for an unsupp
 
 | name | description |
 | --- | --- |
-| - | Polling interval (seconds)
-| - | Synchronize spotArea buttons in the "control" channel
-| - | Suppress "unknown" value for "map.deebotPositionCurrentSpotAreaID" state
-| - | Enable workaround for [weird battery values](https://github.com/mrbungle64/ioBroker.ecovacs-deebot/issues/34) |
-| - | Use alternative API call for lastCleaningMapImageURL and lastCleaningTimestamp (Ozmo 920/950) |
+| Polling interval (seconds) | - |
+| Suppress "unknown" value for "map.deebotPositionCurrentSpotAreaID" state | - |
+| Enable workaround for [weird battery values](https://github.com/mrbungle64/ioBroker.ecovacs-deebot/issues/34) | - |
+| Use alternative API call for lastCleaningMapImageURL and lastCleaningTimestamp (Ozmo 920/950) | - |
