@@ -13,14 +13,12 @@
 
 | name | description |
 | --- | --- |
-| Pause function (control.pause) | - |
-| Resume function (control.resume) | - |
-| Play a sound for locating the device (control.playSound) | - |
-| Voice report for locating the device (control.playIamHere) | - |
+| Pause function (control.pause) | Enable/disable pause function |
+| Resume function (control.resume) | Enable/disable pause function |
+| Play a sound for locating the device (control.playSound) | Enable/disable function for playing a sound |
+| Voice report for locating the device (control.playIamHere) | Enable/disable 'I am here' function |
 
 ### Experimental
-
-These functions are either experimental or activating the function for an unsupported model is experimental.
 
 | name | description |
 | --- | --- |
