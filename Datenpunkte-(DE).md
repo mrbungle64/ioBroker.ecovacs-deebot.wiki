@@ -8,6 +8,8 @@
 |last20Logs|Die Daten der letzten 20 Reinigungen im JSON-Format|
 |lastCleaningMapImageURL|URL zur Karte der letzten Reinigung|
 |lastCleaningTimestamp|Unix Timestamp der letzten Reinigung|
+|lastSquareMeters|Zuletzt gereinigter Bereich (m2)|
+|lastTotalTimeString|Dauer der Reinigung (hh:mm:ss)|
 |totalNumber|Anzahl der Reinigungen gesamt|
 |totalSeconds|Dauer der Reinigungen gesamt (Sekunden)|
 |totalSquareMeters|Gereinigter Bereich (m2)|
