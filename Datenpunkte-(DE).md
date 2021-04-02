@@ -6,6 +6,7 @@
 |ID|Beschreibung|
 |-|-|
 |last20Logs|Die Daten der letzten 20 Reinigungen im JSON-Format|
+|lastCleaningDate|Datum und Uhrzeit der letzten Reinigung|
 |lastCleaningMapImageURL|URL zur Karte der letzten Reinigung|
 |lastCleaningTimestamp|Unix Timestamp der letzten Reinigung|
 |lastSquareMeters|Zuletzt gereinigter Bereich (m2)|
