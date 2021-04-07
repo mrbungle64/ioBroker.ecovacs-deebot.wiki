@@ -1,6 +1,6 @@
 **Table of contents**
+* [[Adapter configuration]]
 * [[States (EN)]]
 * [[Datenpunkte (DE)]]
-* [[Adapter configuration]]
 * [[FAQ]]
 * [[Changelog (archive)]]
