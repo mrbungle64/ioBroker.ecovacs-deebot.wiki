@@ -12,7 +12,8 @@
 
 Table of contents
 
-* [[States (EN)]] / [[Datenpunkte (DE)]]
 * [[Adapter configuration]]
+* [[States (EN)]]
+* [[Datenpunkte (DE)]]
 * [[FAQ]]
 * [[Changelog (archive)]]
