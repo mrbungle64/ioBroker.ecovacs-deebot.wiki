@@ -43,7 +43,7 @@ iobroker fix
 iobroker start
 ```
 
-## Model specific issues
+# Model specific issues
 
 ### There's a strange behavior of the battery value on Deebot 900/901
 
