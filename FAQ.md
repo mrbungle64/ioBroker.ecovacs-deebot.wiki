@@ -26,6 +26,25 @@ node-pre-gyp ERR! build error node-pre-gyp ERR! stack Error: Failed to execute '
  /opt/iobroker/node_modules/canvasnode-pre-gyp ERR! node -v v14.15.1node-pre-gyp ERR! node-pre-gyp -v v0.11.0node-pre-gyp ERR! not ok 
 ```
 
+## Node.js upgrade
+
+### Error: The module '/opt/iobroker/node_modules/canvas/build/Release/canvas.node' was compiled against a different Node.js
+
+```bash
+cd /opt/iobroker/node_modules
+npm rebuild canvas
+```
+
+optional:
+
+```bash
+iobroker stop
+iobroker fix
+iobroker start
+```
+
+## Model specific issues
+
 ### There's a strange behavior of the battery value on Deebot 900/901
 
 It's very likely that this is a firmware bug. You can use the corresponding option in the adapter config as a workaround.
