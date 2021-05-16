@@ -35,6 +35,16 @@ cd /opt/iobroker/node_modules
 npm rebuild canvas
 ```
 
+If the error still persists:
+
+```bash
+cd
+sudo npm uninstall canvas
+cd /opt/iobroker/node_modules
+npm uninstall canvas
+npm install canvas
+```
+
 optional:
 
 ```bash
