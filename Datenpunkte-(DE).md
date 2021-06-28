@@ -96,7 +96,7 @@
 
 ## info (diverse Informationen)
 
-* Ein Teil der Datenpunkte unter "info" werden früher oder später verschoben. Dies ist mit einem Stern (*) vermerkt
+* Ein Teil der Datenpunkte unter "info" wurden mit Version 1.2.0 in die Unterordner "library" (*) und "network" (**) verschoben.
 
 |ID|Beschreibung|
 |-|-|
@@ -115,13 +115,13 @@
 |**deviceStatus** *|Vom Adapter erzeugter Betriebsstatus|
 |**error**|Ausgeschriebener Error Code|
 |**errorCode**|Numerischer Error Code|
-|ip *|IP-Adresse vom Gerät|
-|mac *|MAC-Adresse vom Gerät|
+|ip **|IP-Adresse vom Gerät|
+|mac **|MAC-Adresse vom Gerät|
 |sleepStatus|Zeigt an, ob das Gerät im Standby/Sleep-Modus ist|
 |**version**|Version des Adapters und der Library|
 |waterbox|Zeigt an, ob der Wasserbehälter angebracht ist|
-|wifiSSID *|Name des verbundenen WLAN-Netzwerks|
-|wifiSignal *|Signalstärke (RSSI-Pegel)|
+|wifiSSID **|Name des verbundenen WLAN-Netzwerks|
+|wifiSignal **|Signalstärke (RSSI-Pegel)|
 
 ## map (Karten-spezifische Informationen)
 
