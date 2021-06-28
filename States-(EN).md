@@ -84,6 +84,8 @@
 
 ## info
 
+Some of the states have been moved to the subfolders "library" (*) and "network" (**) with version 1.2.0
+
 |ID|description|
 |-|-|
 |**battery**|Remaining battery (%)|
@@ -101,13 +103,13 @@
 |**deviceStatus** *|The device status|
 |**error**|Error message|
 |**errorCode**|Error code|
-|ip *|IP address of the device|
-|mac *|MAC address of the device|
+|ip **|IP address of the device|
+|mac **|MAC address of the device|
 |sleepStatus|Indicates if the device is in sleep mode|
 |**version**|The version of the adapter and the version the library|
 |waterbox|Indicates if the waterbox is installed|
-|wifiSSID *|The WiFi SSID|
-|wifiSignal *|The signal strength (RSSI)|
+|wifiSSID **|The WiFi SSID|
+|wifiSignal **|The signal strength (RSSI)|
 
 ## map
 
