@@ -96,7 +96,7 @@
 
 ## info (diverse Informationen)
 
-* Ein Teil der Datenpunkte unter "info" wurden mit Version 1.2.0 in die Unterordner "library" (*) und "network" (**) verschoben.
+* Einige der Datenpunkte wurden mit Version 1.2.0 in die Unterordner "library" (*) und "network" (**) verschoben.
 
 |ID|Beschreibung|
 |-|-|
