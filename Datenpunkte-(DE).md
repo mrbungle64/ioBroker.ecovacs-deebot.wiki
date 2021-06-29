@@ -39,8 +39,8 @@
 |**charge**|Zur Ladestation fahren|
 |**clean**|Automatikreinigung starten|
 |cleanSpeed|Saugkraft abfragen und ändern|
-|cleanSpeed_reset|Setzt alle "cleanSpeed" Datenpunkte der SpotAreas unter "map" zurück|
-|cleanSpeed_standard|Standardwert für die "cleanSpeed" Datenpunkte der SpotAreas unter "map"|
+|cleanSpeed_reset|Setzt alle `cleanSpeed` Datenpunkte der SpotAreas unter `map` zurück|
+|cleanSpeed_standard|Standardwert für die `cleanSpeed` Datenpunkte der SpotAreas unter `map`|
 |customArea|Benutzerdefinierte Reinigung für den angegebenen Bereich starten (Koordinaten x1,y1,x2,y2)|
 |customArea_cleanings|Anzahl der Durchgänge bei Benutzerdef. Reinigung|
 |clean_home|Startet eine Autoreinung - falls Reinigung bereits gestartet fährt der Bot zur Ladestation zurück|
@@ -56,8 +56,8 @@
 |spotArea_cleanings|Anzahl der Durchgänge bei Bereichsreinigung|
 |**stop**|Reinigung stoppen|
 |waterLevel|Wasserdurchflussrate abfragen und ändern|
-|waterLevel_reset|Setzt alle "waterLevel" Datenpunkte der SpotAreas unter "map" zurück|
-|waterLevel_standard|Standardwert für die "waterLevel" Datenpunkte der SpotAreas unter "map"|
+|waterLevel_reset|Setzt alle `waterLevel` Datenpunkte der SpotAreas unter `map` zurück|
+|waterLevel_standard|Standardwert für die `waterLevel` Datenpunkte der SpotAreas unter `map`|
 
 ### control.extended (erweiterte Steuerungselemente)
 
@@ -101,7 +101,7 @@
 
 ## info (diverse Informationen)
 
-* Einige der Datenpunkte wurden mit Version 1.2.0 in die Unterordner "library" (*) und "network" (**) verschoben.
+* Einige der Datenpunkte wurden mit Version 1.2.0 in die Unterordner `library` (*) und `network` (**) verschoben.
 
 |ID|Beschreibung|
 |-|-|
@@ -189,14 +189,14 @@
 
 ### Verschiedene Kanäle unter map.[MapMID]
 
-Diese Kanäle sind nur bei Geräten vom 950er Typ verfügbar (siehe "info.deviceIs950type")
+Diese Kanäle sind nur bei Geräten vom 950er Typ verfügbar (siehe `info.deviceIs950type`)
 
 |Kanal|Beschreibung|
 |-|-|
-|_savedBoundaries_|Wird erstellt von map.[MapID].virtualBoundaries.[VirtualBoundaryID].saveVirtualBoundary|
-|_savedBoundarySets_|Wird erstellt von map.[MapID].saveVirtualBoundarySet|
-|_savedCustomAreas_|Wird erstellt von map.lastUsedCustomAreaValues_save|
-|_savedSpotAreas_|Wird erstellt von map.currentSpotAreaValues_save|
+|_savedBoundaries_|Wird erstellt von `map.[MapID].virtualBoundaries.[VirtualBoundaryID].saveVirtualBoundary`|
+|_savedBoundarySets_|Wird erstellt von `map.[MapID].saveVirtualBoundarySet`|
+|_savedCustomAreas_|Wird erstellt von `map.lastUsedCustomAreaValues_save`|
+|_savedSpotAreas_|Wird erstellt von `map.currentSpotAreaValues_save`|
 
 ## Anmerkungen
 
