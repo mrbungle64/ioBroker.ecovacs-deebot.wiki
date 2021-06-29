@@ -1,6 +1,6 @@
 ## cleaninglog (Reinigungsprotokoll)
 
-* Sollte der Channel "cleaninglog" nicht vorhanden sein kann dieser über die Einstellung "Zeige sämtliche Werte vom Reinigungsprotokoll (cleaninglog)" aktiviert werden
+* Sollte der Channel `cleaninglog` nicht vorhanden sein kann dieser über die Einstellung "Zeige sämtliche Werte vom Reinigungsprotokoll (cleaninglog)" aktiviert werden
 * Die "lastCleaning..." Datenpunkte sind nur bei Modellen mit Laser- und Kamera-Navigation verfügbar
 
 |ID|Beschreibung|
@@ -151,11 +151,6 @@
 |lastUsedCustomAreaValues_save|Speichert den Wert des Datenpunkts "lastUsedCustomAreaValues" dauerhauft|
 |relocationState|Zeigt an, ob die Position neu bestimmt werden muss und währenddessen den Status|
 
-### map.savedCustomAreas (gespeicherte Benutzerdefinierte Bereiche)
-|ID|Beschreibung|
-|-|-|
-|*customArea_[timestamp]*|Die Werte eines gespeicherten benutzerdefinierten Bereichs|
-
 ### map.[MapID]
 |ID|description|
 |loadMapImage||
@@ -181,8 +176,8 @@
 ### map.[MapMID].virtualBoundaries.[virtualBoundaryID] (Virtuelle Grenzen)
 |ID|Beschreibung|
 |-|-|
-|_deleteVirtualBoundary_||
-|_saveVirtualBoundary_||
+|_deleteVirtualBoundary_|Löscht den Virtuellen Bereich (endgültig)|
+|_saveVirtualBoundary_|Speichert den Virtuellen Bereich unter `savedBoundaries`|
 |_virtualBoundaryCoordinates_|Koordinaten der Virtuellen Bereichs|
 |_virtualBoundaryID_|ID des Virtuellen Bereichs|
 |_virtualBoundaryType_|Typ des Virtuellen Bereichs|
