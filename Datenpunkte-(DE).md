@@ -153,6 +153,7 @@
 
 ### map.[MapID]
 |ID|description|
+|-|-|
 |loadMapImage||
 |map64||
 |mapDeactivationTimestamp||
