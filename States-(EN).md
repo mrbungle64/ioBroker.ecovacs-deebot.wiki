@@ -179,10 +179,10 @@ This channels are only available for 950 type models (see "info.deviceIs950type"
 
 |Channel|description|
 |-|-|
-|_savedBoundaries_||
-|_savedBoundarySets_||
-|_savedCustomAreas_||
-|_savedSpotAreas_||
+|_savedBoundaries_|Created by map.[MapID].virtualBoundaries.[VirtualBoundaryID].saveVirtualBoundary|
+|_savedBoundarySets_|Created by map.[MapID].saveVirtualBoundarySet|
+|_savedCustomAreas_|Created by map.lastUsedCustomAreaValues_save|
+|_savedSpotAreas_|Created by map.currentSpotAreaValues_save|
 
 ## Remarks
 
