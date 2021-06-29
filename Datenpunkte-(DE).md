@@ -168,7 +168,7 @@
 |_cleanSpeed_|Gesondert einstellbare Saugstärke für diesen Bereich|
 |_cleanSpotArea_|Startet eine Reinigung des Bereichs|
 |_spotAreaBoundaries_|Koordinaten der Grenzen des Bereichs|
-|_spotAreaDeactivationTimestamp_|Unix Timestamp wann der Bereich ungültig wurde|
+|_spotAreaDeactivationTimestamp_|Zeitstempel (Unix Timestamp) für einen deaktivierten Bereich|
 |_spotAreaID_|ID/Nummer des Bereichs|
 |_spotAreaIsAvailable_|Zeigt an, ob der Bereich (noch) gültig ist|
 |_spotAreaName_|Name des Bereichs|
