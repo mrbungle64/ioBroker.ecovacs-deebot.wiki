@@ -39,8 +39,11 @@
 |**charge**|Zur Ladestation fahren|
 |**clean**|Automatikreinigung starten|
 |cleanSpeed|Saugkraft abfragen und ändern|
+|cleanSpeed_reset|Setzt alle "cleanSpeed" Datenpunkte der SpotAreas unter "map" zurück|
+|cleanSpeed_standard|Standardwert für die "cleanSpeed" Datenpunkte der SpotAreas unter "map"|
 |customArea|Benutzerdefinierte Reinigung für den angegebenen Bereich starten (Koordinaten x1,y1,x2,y2)|
 |customArea_cleanings|Anzahl der Durchgänge bei Benutzerdef. Reinigung|
+|clean_home|Startet eine Autoreinung - falls Reinigung bereits gestartet fährt der Bot zur Ladestation zurück|
 |edge|Startet eine Rand-Reinigung|
 |pause|Pausiert die Reinigung|
 |playIamHere|"Ich bin hier" abspielen|
@@ -53,6 +56,8 @@
 |spotArea_cleanings|Anzahl der Durchgänge bei Bereichsreinigung|
 |**stop**|Reinigung stoppen|
 |waterLevel|Wasserdurchflussrate abfragen und ändern|
+|waterLevel_reset|Setzt alle "waterLevel" Datenpunkte der SpotAreas unter "map" zurück|
+|waterLevel_standard|Standardwert für die "waterLevel" Datenpunkte der SpotAreas unter "map"|
 
 ### control.extended (erweiterte Steuerungselemente)
 
