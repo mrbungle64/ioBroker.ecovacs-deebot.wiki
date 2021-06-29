@@ -186,7 +186,7 @@ This channels are only available for 950 type models (see "info.deviceIs950type"
 
 ## Remarks
 
-* The majority of the states depend on the model. The highest probability that the state will be filled to the full extent is with the fully [supported models](https://github.com/mrbungle64/ioBroker.ecovacs-deebot#supported-models).
+* The majority of the states depend on the model. The highest probability that the state will be created and filled to the full extent is with the fully [supported models](https://github.com/mrbungle64/ioBroker.ecovacs-deebot#supported-models).
 * In the adapter settings you can activate several states (but not all) - if they are not available for the model by default.
 * States, which are available for each model are displayed **bold**
 * Channels and their States, which are created dynamically (e.g. depending on the areas of the map) are displayed in _italics_.
