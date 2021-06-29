@@ -187,6 +187,17 @@
 |_virtualBoundaryID_|ID des Virtuellen Bereichs|
 |_virtualBoundaryType_|Typ des Virtuellen Bereichs|
 
+### Verschiedene Kanäle unter map.[MapMID]
+
+Diese Kanäle sind nur bei Geräten vom 950er Typ verfügbar (siehe "info.deviceIs950type")
+
+|Kanal|Beschreibung|
+|-|-|
+|savedBoundaries||
+|savedBoundarySets||
+|savedCustomAreas||
+|savedSpotAreas||
+
 ## Anmerkungen
 
 * Die Mehrzahl der Datenpunkte sind vom Modell abhängig. Die höchste Wahrscheinlichkeit, dass im vollem Umfang die Datenpunkte befüllt werden, hat man bei den [vollständig supporteten](https://github.com/mrbungle64/ioBroker.ecovacs-deebot#supported-models) Modellen
