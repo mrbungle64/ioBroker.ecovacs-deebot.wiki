@@ -143,6 +143,7 @@ Some of the states have been moved to the subfolders "library" (*) and "network"
 
 ### map.[MapID]
 |ID|description|
+|-|-|
 |loadMapImage||
 |map64||
 |mapDeactivationTimestamp||
@@ -154,7 +155,7 @@ Some of the states have been moved to the subfolders "library" (*) and "network"
 ### map.[MapID].spotAreas.[spotAreaID]
 |ID|description|
 |-|-|
-|_cleanSpeed||
+|_cleanSpeed_||
 |_cleanSpotArea_||
 |_spotAreaBoundaries_||
 |_spotAreaDeactivationTimestamp_||
@@ -178,7 +179,7 @@ This channels are only available for 950 type models (see "info.deviceIs950type"
 
 |Channel|description|
 |-|-|
-|savedBoundaries||
-|savedBoundarySets||
-|savedCustomAreas||
-|savedSpotAreas||
+|_savedBoundaries_||
+|_savedBoundarySets_||
+|_savedCustomAreas_||
+|_savedSpotAreas_||
