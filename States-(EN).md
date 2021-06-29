@@ -177,6 +177,8 @@ Some of the states have been moved to the subfolders `library` (*) and `network`
 
 This channels are only available for 950 type models (see `info.deviceIs950type`)
 
+In each of these channels, buttons are available for restoring and to rerun the saved area cleanings.
+
 |Channel|description|
 |-|-|
 |_savedBoundaries_|Created by `map.[MapID].virtualBoundaries.[VirtualBoundaryID].saveVirtualBoundary`|
