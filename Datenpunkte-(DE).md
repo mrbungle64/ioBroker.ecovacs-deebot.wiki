@@ -152,27 +152,27 @@
 |relocationState|Zeigt an, ob die Position neu bestimmt werden muss und währenddessen den Status|
 
 ### map.[MapID]
-|ID|description|
+|ID|Beschreibung|
 |-|-|
-|loadMapImage||
+|loadMapImage|Lädt die aktuelle Karte als Bild (siehe `map64`)|
 |map64||
-|mapDeactivationTimestamp||
-|mapID||
-|mapIsAvailable||
-|mapName||
-|saveVirtualBoundarySet||
+|mapDeactivationTimestamp|Zeitstempel (Unix Timestamp) für eine deaktivierte Karte|
+|mapID|ID der Karte|
+|mapIsAvailable|Zeigt an, ob diese Karte noch verfügbar ist|
+|mapName|Name der Karte|
+|saveVirtualBoundarySet|Speichert den Satz von Virtuellen Bereichen unter `savedBoundarySets`|
 
 ### map.[MapMID].spotAreas.[spotAreaID] (Bereiche)
 |ID|Beschreibung|
 |-|-|
-|_cleanSpeed||
+|_cleanSpeed_|Gesondert einstellbare Saugstärke für diesen Bereich|
 |_cleanSpotArea_|Startet eine Reinigung des Bereichs|
 |_spotAreaBoundaries_|Koordinaten der Grenzen des Bereichs|
 |_spotAreaDeactivationTimestamp_|Unix Timestamp wann der Bereich ungültig wurde|
 |_spotAreaID_|ID/Nummer des Bereichs|
 |_spotAreaIsAvailable_|Zeigt an, ob der Bereich (noch) gültig ist|
 |_spotAreaName_|Name des Bereichs|
-|_waterLevel_||
+|_waterLevel_|Gesondert einstellbare Wasserzufuhr für diesen Bereich|
 
 ### map.[MapMID].virtualBoundaries.[virtualBoundaryID] (Virtuelle Grenzen)
 |ID|Beschreibung|
