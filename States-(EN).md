@@ -171,3 +171,14 @@ Some of the states have been moved to the subfolders "library" (*) and "network"
 |_virtualBoundaryCoordinates_||
 |_virtualBoundaryID_||
 |_virtualBoundaryType_||
+
+### Various channels in map.[MapMID]
+
+This channels are only available for 950 type models (see "info.deviceIs950type")
+
+|Channel|description|
+|-|-|
+|savedBoundaries||
+|savedBoundarySets||
+|savedCustomAreas||
+|savedSpotAreas||
