@@ -193,10 +193,10 @@ Diese Kanäle sind nur bei Geräten vom 950er Typ verfügbar (siehe "info.device
 
 |Kanal|Beschreibung|
 |-|-|
-|savedBoundaries||
-|savedBoundarySets||
-|savedCustomAreas||
-|savedSpotAreas||
+|_savedBoundaries_|Wird erstellt von map.[MapID].virtualBoundaries.[VirtualBoundaryID].saveVirtualBoundary|
+|_savedBoundarySets_|Wird erstellt von map.[MapID].saveVirtualBoundarySet|
+|_savedCustomAreas_|Wird erstellt von map.lastUsedCustomAreaValues_save|
+|_savedSpotAreas_|Wird erstellt von map.currentSpotAreaValues_save|
 
 ## Anmerkungen
 
