@@ -156,19 +156,33 @@
 |-|-|
 |*customArea_[timestamp]*|Die Werte eines gespeicherten benutzerdefinierten Bereichs|
 
+### map.[MapID]
+|ID|description|
+|loadMapImage||
+|map64||
+|mapDeactivationTimestamp||
+|mapID||
+|mapIsAvailable||
+|mapName||
+|saveVirtualBoundarySet||
+
 ### map.[MapMID].spotAreas.[spotAreaID] (Bereiche)
 |ID|Beschreibung|
 |-|-|
+|_cleanSpeed||
 |_cleanSpotArea_|Startet eine Reinigung des Bereichs|
 |_spotAreaBoundaries_|Koordinaten der Grenzen des Bereichs|
 |_spotAreaDeactivationTimestamp_|Unix Timestamp wann der Bereich ungültig wurde|
 |_spotAreaID_|ID/Nummer des Bereichs|
 |_spotAreaIsAvailable_|Zeigt an, ob der Bereich (noch) gültig ist|
 |_spotAreaName_|Name des Bereichs|
+|_waterLevel_||
 
 ### map.[MapMID].virtualBoundaries.[virtualBoundaryID] (Virtuelle Grenzen)
 |ID|Beschreibung|
 |-|-|
+|_deleteVirtualBoundary_||
+|_saveVirtualBoundary_||
 |_virtualBoundaryCoordinates_|Koordinaten der Virtuellen Bereichs|
 |_virtualBoundaryID_|ID des Virtuellen Bereichs|
 |_virtualBoundaryType_|Typ des Virtuellen Bereichs|
