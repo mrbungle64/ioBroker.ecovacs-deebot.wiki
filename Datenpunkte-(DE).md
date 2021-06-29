@@ -187,6 +187,8 @@
 
 Diese Kanäle sind nur bei Geräten vom 950er Typ verfügbar (siehe `info.deviceIs950type`)
 
+In diesen Kanälen sind jeweils Buttons zum Wiederherstellen und erneuten Ausführen der gespeicherten Bereichsreinigungen verfügbar.
+
 |Kanal|Beschreibung|
 |-|-|
 |_savedBoundaries_|Wird erstellt von `map.[MapID].virtualBoundaries.[VirtualBoundaryID].saveVirtualBoundary`|
