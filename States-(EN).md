@@ -1,6 +1,6 @@
 ## cleaninglog
 
-* If the channel "cleaninglog" is not available, it can be activated via the setting "Display various cleaninglog values (cleaninglog)"
+* If the channel `cleaninglog` is not available, it can be activated via the setting "Display various cleaninglog values (cleaninglog)"
 * The "lastCleaning..." states are only available on models with laser and camera navigation
 
 |ID|description|
@@ -34,8 +34,8 @@
 |**charge**|Return to the charging station|
 |**clean**|Start automatic cleaning|
 |cleanSpeed|Cleaning power|
-|cleanSpeed_reset|Reset clean speed for all spot areas|
-|cleanSpeed_standard|Clean speed for spot areas if no other value is set|
+|cleanSpeed_reset|Reset `cleanSpeed` for all spot areas|
+|cleanSpeed_standard|`cleanSpeed` for spot areas if no other value is set|
 |customArea|Start user-defined cleaning for the specified area (coordinates x1,y1,x2,y2)|
 |customArea_cleanings|Number cleanings for the specified area|
 |edge|Start edge cleaning|
@@ -50,8 +50,8 @@
 |spotArea_cleanings|Number cleanings for the specified area(s)|
 |**stop**|Stop the cleaning|
 |waterLevel|Water flow rate|
-|waterLevel_reset|Reset water level for all spot areas|
-|waterLevel_standard|Water level for spot areas if no other value is set|
+|waterLevel_reset|Reset 'waterLevel' for all spot areas|
+|waterLevel_standard|`waterLevel` for spot areas if no other value is set|
 
 ### control.extended
 
@@ -88,7 +88,7 @@
 
 ## info
 
-Some of the states have been moved to the subfolders "library" (*) and "network" (**) with version 1.2.0
+Some of the states have been moved to the subfolders `library` (*) and `network` (**) with version 1.2.0
 
 |ID|description|
 |-|-|
@@ -175,14 +175,14 @@ Some of the states have been moved to the subfolders "library" (*) and "network"
 
 ### Various channels in map.[MapMID]
 
-This channels are only available for 950 type models (see "info.deviceIs950type")
+This channels are only available for 950 type models (see `info.deviceIs950type`)
 
 |Channel|description|
 |-|-|
-|_savedBoundaries_|Created by map.[MapID].virtualBoundaries.[VirtualBoundaryID].saveVirtualBoundary|
-|_savedBoundarySets_|Created by map.[MapID].saveVirtualBoundarySet|
-|_savedCustomAreas_|Created by map.lastUsedCustomAreaValues_save|
-|_savedSpotAreas_|Created by map.currentSpotAreaValues_save|
+|_savedBoundaries_|Created by `map.[MapID].virtualBoundaries.[VirtualBoundaryID].saveVirtualBoundary`|
+|_savedBoundarySets_|Created by `map.[MapID].saveVirtualBoundarySet`|
+|_savedCustomAreas_|Created by `map.lastUsedCustomAreaValues_save`|
+|_savedSpotAreas_|Created by `map.currentSpotAreaValues_save`|
 
 ## Remarks
 
