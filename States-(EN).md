@@ -34,6 +34,8 @@
 |**charge**|Return to the charging station|
 |**clean**|Start automatic cleaning|
 |cleanSpeed|Cleaning power|
+|cleanSpeed_reset|Reset clean speed for all spot areas|
+|cleanSpeed_standard|Clean speed for spot areas if no other value is set|
 |customArea|Start user-defined cleaning for the specified area (coordinates x1,y1,x2,y2)|
 |customArea_cleanings|Number cleanings for the specified area|
 |edge|Start edge cleaning|
@@ -48,6 +50,8 @@
 |spotArea_cleanings|Number cleanings for the specified area(s)|
 |**stop**|Stop the cleaning|
 |waterLevel|Water flow rate|
+|waterLevel_reset|Reset water level for all spot areas|
+|waterLevel_standard|Water level for spot areas if no other value is set|
 
 ### control.extended
 
