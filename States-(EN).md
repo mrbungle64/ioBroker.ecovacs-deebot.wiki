@@ -141,19 +141,33 @@ Some of the states have been moved to the subfolders "library" (*) and "network"
 |-|-|
 |*customArea_[timestamp]*||
 
-### map.[MapMID].spotAreas.[spotAreaID]
+### map.[MapID]
+|ID|description|
+|loadMapImage||
+|map64||
+|mapDeactivationTimestamp||
+|mapID||
+|mapIsAvailable||
+|mapName||
+|saveVirtualBoundarySet||
+
+### map.[MapID].spotAreas.[spotAreaID]
 |ID|description|
 |-|-|
+|_cleanSpeed||
 |_cleanSpotArea_||
 |_spotAreaBoundaries_||
 |_spotAreaDeactivationTimestamp_||
 |_spotAreaID_||
 |_spotAreaIsAvailable_||
 |_spotAreaName_||
+|_waterLevel_||
 
-### map.[MapMID].virtualBoundaries.[virtualBoundaryID]
+### map.[MapID].virtualBoundaries.[virtualBoundaryID]
 |ID|description|
 |-|-|
+|_deleteVirtualBoundary_||
+|_saveVirtualBoundary_||
 |_virtualBoundaryCoordinates_||
 |_virtualBoundaryID_||
 |_virtualBoundaryType_||
