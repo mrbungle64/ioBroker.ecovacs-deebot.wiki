@@ -120,6 +120,7 @@
 |**deviceStatus** *|Vom Adapter erzeugter Betriebsstatus|
 |**error**|Ausgeschriebener Error Code|
 |**errorCode**|Numerischer Error Code|
+|firmwareVersion|Firmware Version|
 |ip **|IP-Adresse vom Gerät|
 |mac **|MAC-Adresse vom Gerät|
 |sleepStatus|Zeigt an, ob das Gerät im Standby/Sleep-Modus ist|
