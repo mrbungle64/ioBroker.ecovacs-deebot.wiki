@@ -107,6 +107,7 @@ Some of the states have been moved to the subfolders `library` (*) and `network`
 |**deviceStatus** *|The device status|
 |**error**|Error message|
 |**errorCode**|Error code|
+|firmwareVersion|Firmware version|
 |ip **|IP address of the device|
 |mac **|MAC address of the device|
 |sleepStatus|Indicates if the device is in sleep mode|
