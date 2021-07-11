@@ -1,3 +1,7 @@
+## Notice
+
+**This page is outdated**
+
 ## Library
 
 This adapter uses the [ecovacs-deebot.js](https://github.com/mrbungle64/ecovacs-deebot.js) library. Follow [this link](https://github.com/mrbungle64/ecovacs-deebot.js/wiki) for further information.
