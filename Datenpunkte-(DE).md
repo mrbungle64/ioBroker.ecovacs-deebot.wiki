@@ -44,13 +44,13 @@
 |customArea|Benutzerdefinierte Reinigung für den angegebenen Bereich starten (Koordinaten x1,y1,x2,y2)|
 |customArea_cleanings|Anzahl der Durchgänge bei Benutzerdef. Reinigung|
 |clean_home|Startet eine Autoreinung - falls Reinigung bereits gestartet fährt der Bot zur Ladestation zurück|
-|edge|Startet eine Rand-Reinigung|
+|edge|Startet eine Rand-Reinigung (nicht für Laser-navigierte Modelle verfügbar)|
 |pause|Pausiert die Reinigung|
 |playIamHere|"Ich bin hier" abspielen|
 |playSound|Sound/Melodie abspielen|
 |relocate|Den Standort ändern|
 |resume|Fortsetzen (wenn pausiert)|
-|spot|Startet eine Spot-Reinigung|
+|spot|Startet eine Spot-Reinigung (nicht für Laser-navigierte Modelle verfügbar)|
 |spotArea|Bereichsreinigung für den/die angegebenen Bereich(e) starten (komma-separiert)|
 |*spotArea_[spotAreaID]*|Bereichsreinigung für diesen Bereich starten|
 |spotArea_cleanings|Anzahl der Durchgänge bei Bereichsreinigung|
