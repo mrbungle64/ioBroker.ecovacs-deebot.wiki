@@ -70,7 +70,7 @@
 |goToPosition|Diese Funktion erwartet x,y-Koordinaten und simuliert eine GoTo-Funktion|
 |pauseBeforeDockingChargingStation|Einmalig pausieren, bevor an der Ladestation angedockt wird|
 |pauseBeforeDockingIfWaterboxInstalled|Wenn der Wasserbehälter angebracht ist pausieren, bevor an der Ladestation angedockt wird|
-|pauseWhenEnteringSpotArea|Einmalig pausieren ,wenn die eingetragene SpotArea erreicht ist|
+|pauseWhenEnteringSpotArea|Einmalig pausieren, wenn die eingetragene SpotArea erreicht ist|
 |pauseWhenLeavingSpotArea|Einmalig pausieren, wenn die eingetragene SpotArea verlassen wird|
 
 ### control.move (manuelle Steuerung)
