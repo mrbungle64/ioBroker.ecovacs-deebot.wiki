@@ -38,13 +38,13 @@
 |cleanSpeed_standard|`cleanSpeed` for spot areas if no other value is set|
 |customArea|Start user-defined cleaning for the specified area (coordinates x1,y1,x2,y2)|
 |customArea_cleanings|Number cleanings for the specified area|
-|edge|Start edge cleaning|
+|edge|Start edge cleaning (not available for laser-navigated models)|
 |pause|Pauses the cleaning|
 |playIamHere|Play "I am here"|
 |playSound|Play a sound|
 |relocate|Change the location|
 |resume|Resume the cleaning|
-|spot|Start spot cleaning|
+|spot|Start spot cleaning (not available for laser-navigated models)|
 |spotArea|Start area cleaning for the specified area(s) (comma-separated)|
 |*spotArea_[spotAreaID]*|Start area cleaning for this area|
 |spotArea_cleanings|Number cleanings for the specified area(s)|
