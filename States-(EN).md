@@ -1,3 +1,10 @@
+## Remarks
+
+* The majority of the states depend on the model. The highest probability that the state will be created and filled to the full extent is with the fully [supported models](https://github.com/mrbungle64/ioBroker.ecovacs-deebot#supported-models).
+* In the adapter settings you can activate several states (but not all) - if they are not available for the model by default.
+* States, which are available for each model are displayed **bold**
+* Channels and their States, which are created dynamically (e.g. depending on the areas of the map) are displayed in _italics_.
+
 ## cleaninglog
 
 * If the channel `cleaninglog` is not available, it can be activated via the setting "Display various cleaninglog values (cleaninglog)"
@@ -186,10 +193,3 @@ In each of these channels, buttons are available for restoring and to rerun the 
 |_savedBoundarySets_|Created by `map.[MapID].saveVirtualBoundarySet`|
 |_savedCustomAreas_|Created by `map.lastUsedCustomAreaValues_save`|
 |_savedSpotAreas_|Created by `map.currentSpotAreaValues_save`|
-
-## Remarks
-
-* The majority of the states depend on the model. The highest probability that the state will be created and filled to the full extent is with the fully [supported models](https://github.com/mrbungle64/ioBroker.ecovacs-deebot#supported-models).
-* In the adapter settings you can activate several states (but not all) - if they are not available for the model by default.
-* States, which are available for each model are displayed **bold**
-* Channels and their States, which are created dynamically (e.g. depending on the areas of the map) are displayed in _italics_.
