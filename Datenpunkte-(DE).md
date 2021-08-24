@@ -1,3 +1,10 @@
+## Anmerkungen
+
+* Die Mehrzahl der Datenpunkte sind vom Modell abhängig. Die höchste Wahrscheinlichkeit, dass im vollem Umfang die Datenpunkte erstellt und befüllt werden, hat man bei den [vollständig supporteten](https://github.com/mrbungle64/ioBroker.ecovacs-deebot#supported-models) Modellen
+* In den Adapter Einstellungen kann man einige (aber nicht alle) Datenpunkte aktivieren - falls nicht standardmäßig für das Modell vorhanden
+* Datenpunkte, welche bei jedem Modell vorhanden sind werden **fett** dargestellt
+* Datenpunkte bzw. dessen Ordner, welche dynamisch erzeugt werden (z.B. abhängig von den Bereichen der Karte) sind *kursiv* dargestellt
+
 ## cleaninglog (Reinigungsprotokoll)
 
 * Sollte der Channel `cleaninglog` nicht vorhanden sein kann dieser über die Einstellung "Zeige sämtliche Werte vom Reinigungsprotokoll (cleaninglog)" aktiviert werden
@@ -87,8 +94,6 @@
 |stop|Stop|
 
 ## history
-
-* Die Datenpunkte unter "history" werden früher oder später verschoben oder ggf. abgelöst/entfernt
 
 |ID|Beschreibung|
 |-|-|
@@ -196,10 +201,3 @@ In diesen Kanälen sind jeweils Buttons zum Wiederherstellen und erneuten Ausfü
 |_savedBoundarySets_|Wird erstellt von `map.[MapID].saveVirtualBoundarySet`|
 |_savedCustomAreas_|Wird erstellt von `map.lastUsedCustomAreaValues_save`|
 |_savedSpotAreas_|Wird erstellt von `map.currentSpotAreaValues_save`|
-
-## Anmerkungen
-
-* Die Mehrzahl der Datenpunkte sind vom Modell abhängig. Die höchste Wahrscheinlichkeit, dass im vollem Umfang die Datenpunkte erstellt und befüllt werden, hat man bei den [vollständig supporteten](https://github.com/mrbungle64/ioBroker.ecovacs-deebot#supported-models) Modellen
-* In den Adapter Einstellungen kann man diverse (aber nicht alle) Datenpunkte aktivieren - falls nicht standardmäßig für das Modell vorhanden
-* Datenpunkte, welche bei jedem Modell vorhanden sind werden **fett** dargestellt
-* Datenpunkte bzw. dessen Ordner, welche dynamisch erzeugt werden (z.B. abhängig von den Bereichen der Karte) sind *kursiv* dargestellt
