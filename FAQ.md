@@ -32,7 +32,7 @@ node-pre-gyp ERR! build error node-pre-gyp ERR! stack Error: Failed to execute '
 
 ```bash
 cd /opt/iobroker/node_modules
-npm rebuild canvas
+npm rebuild canvas --update-binary
 ```
 
 If the error still persists:
