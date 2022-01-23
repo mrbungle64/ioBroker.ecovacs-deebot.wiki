@@ -45,14 +45,6 @@ npm uninstall canvas
 npm install canvas
 ```
 
-optional:
-
-```bash
-iobroker stop
-iobroker fix
-iobroker start
-```
-
 # Model specific issues
 
 ### There's a strange behavior of the battery value on Deebot 900/901
