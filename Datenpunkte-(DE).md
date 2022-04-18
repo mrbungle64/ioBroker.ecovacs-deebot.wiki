@@ -68,12 +68,15 @@
 
 ### control.extended (erweiterte Steuerungselemente)
 
-* Diese Funktionen müssen über den Punkt "Einige weitere experimentelle Features ("control.extended" Kanal)" freigeschaltet werden
-
 |ID|Beschreibung|
 |-|-|
 |continuousCleaning|Kontinuierliche Reinigung ein/aus|
 |doNotDisturb|Nicht-Stören-Modus ein/aus|
+
+* Die folgenden Funktionen müssen über den Punkt "Einige weitere experimentelle Features ("control.extended" Kanal)" freigeschaltet werden
+
+|ID|Beschreibung|
+|-|-|
 |goToPosition|Diese Funktion erwartet x,y-Koordinaten und simuliert eine GoTo-Funktion|
 |pauseBeforeDockingChargingStation|Einmalig pausieren, bevor an der Ladestation angedockt wird|
 |pauseBeforeDockingIfWaterboxInstalled|Wenn der Wasserbehälter angebracht ist pausieren, bevor an der Ladestation angedockt wird|
