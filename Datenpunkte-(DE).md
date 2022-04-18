@@ -68,7 +68,7 @@
 
 ### control.extended (erweiterte Steuerungselemente)
 
-* Diese Funktionen müssen über den Punkt "Einige weitere experimentelle Features im control Kanal" freigeschaltet werden
+* Diese Funktionen müssen über den Punkt "Einige weitere experimentelle Features ("control.extended" Kanal)" freigeschaltet werden
 
 |ID|Beschreibung|
 |-|-|
