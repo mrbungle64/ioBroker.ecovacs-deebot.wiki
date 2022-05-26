@@ -1,18 +1,5 @@
 ## Changelog archive
 
-### 1.3.2
-* Bumped follow-redirects to 1.14.7 (fix for CVE-2022-0155) and some other dependencies
-* Added N8 PRO+
-
-### 1.3.1
-* Fix the cleaning functions for the Deebot 710 series
-
-### 1.3.0
-* Using library version 0.7.0 (beta)
-* The minimum required version of Node.js is now 12.x
-* Some improvements for newer models (e.g. T9 series)
-* Some other improvements and fixes
-
 ### 1.2.4
 * Using library version 0.6.8
 * Some optimizations
