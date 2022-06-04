@@ -11,8 +11,8 @@
 
 Table of contents
 
-* [[Adapter configuration]]
+* [[Adapter configuration (EN)|Adapter configuration]]
 * [[States (EN)]] / [[Datenpunkte (DE)]]
-* [[FAQ]]
-* [[Informationen und Praxistipps]]
+* [[FAQ (EN)|FAQ]]
+* [[Informationen und Praxistipps (DE)|Informationen und Praxistipps]]
 * [[Changelog (archive)]]
