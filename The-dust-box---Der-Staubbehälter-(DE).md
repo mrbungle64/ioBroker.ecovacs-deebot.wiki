@@ -12,17 +12,6 @@ Nützlich um dies in einer Visualisierung darzustellen.
 Unix Timestamp der letzten Entleerung.
 Nützlich für Skripte.
 
-In Kürze werden voraussichtlich noch folgende dazu kommen:
-- "history.cleaningTimeSinceLastDustboxRemoved": 
-Anzahl Sekunden seit der letzten Entleerung. 
-Nützlich für Skripte.
-- "history.cleaningTimeSinceLastDustboxRemovedString": 
-Zeitraum seit der letzten Entleerung (hh:mm:ss). 
-Nützlich um dies in einer Visualisierung darzustellen.
-- "history.squareMetersSinceLastDustboxRemoved": 
-Anzahl gereinigter Fläche in qm seit der letzten Entleerung. 
-Nützlich für Skripte und für die Visualisierung.
-
 **Modelle und Aktivierung**
 
 Für den Fall, dass diese Datenpunkte fehlen, kann dies in den Adapter Einstellungen unter "Zeige an, ob die Staubbox eingesetzt ist (info.dustbox)" aktiviert werden.
