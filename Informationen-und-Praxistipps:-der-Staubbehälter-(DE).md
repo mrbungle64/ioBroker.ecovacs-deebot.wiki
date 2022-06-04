@@ -1,4 +1,4 @@
-**Datenpunkte**
+# Datenpunkte
 
 (Stand Ende Mai 2022):
 - "info.dustbox": 
@@ -10,7 +10,9 @@ Nützlich um dies in einer Visualisierung darzustellen.
 Unix Timestamp der letzten Entleerung.
 Nützlich für Skripte.
 
-**Modelle und Aktivierung**
+# Praxistipps
+
+## Aktivierung
 
 Für den Fall, dass diese Datenpunkte fehlen, kann dies in den Adapter Einstellungen unter "Zeige an, ob die Staubbox eingesetzt ist (info.dustbox)" aktiviert werden.
 
@@ -23,7 +25,7 @@ Demnächst wird da zumindest noch die OZMO T8 AIVI dazu kommen - und ggf. weiter
 Bei sämtlichen Modellen muss es allerdings "aktiviert" werden.
 Beim Deebot 900/901 (und evtl. auch anderen Modellen) funktioniert die Funktion allerdings trotz Aktivierung nicht.
 
-**Wenn der Adapter das Einsetzen und Entnehmen des Staubbehälter nicht erkennt**
+## Wenn der Adapter das Einsetzen und Entnehmen des Staubbehälter nicht erkennt
 
 Wenn sich der Wert von "info.dustbox" beim Einsetzen und Entnehmen des Staubbehälter nicht (oder nur verzögert) ändert:
 
