@@ -1,5 +1,3 @@
-**Der Staubbehälter**
-
 **Datenpunkte**
 
 (Stand Ende Mai 2022):
