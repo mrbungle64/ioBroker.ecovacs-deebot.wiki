@@ -29,7 +29,7 @@
 |-|-|
 |cleanType|Current clean type|
 |cleanedArea|Current cleaned area (m²)|
-|cleanedSeconds|Current cleaned area (m²)|
+|cleanedSeconds|Current cleaning time (seconds)|
 |cleanedTime|Current cleaning time|
 
 ## consumable
