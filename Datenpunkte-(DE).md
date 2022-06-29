@@ -7,8 +7,8 @@
 
 ## cleaninglog (Reinigungsprotokoll)
 
-* Sollte der Channel `cleaninglog` nicht vorhanden sein kann dieser über die Einstellung "Zeige sämtliche Werte vom Reinigungsprotokoll (cleaninglog)" aktiviert werden
-* Die "lastCleaning..." Datenpunkte sind nur bei Modellen mit Laser- und Kamera-Navigation verfügbar
+* Sollte der Channel `cleaninglog` nicht vorhanden sein kann dieser über die Einstellung "Zeige sämtliche Werte vom Reinigungsprotokoll (cleaninglog)" aktiviert werden (bis zu Version 1.4.4)
+* Die "lastCleaning..." Datenpunkte sind nur bei Modellen mit Laser- oder Kamera-Navigation verfügbar
 
 |ID|Beschreibung|
 |-|-|
@@ -22,6 +22,14 @@
 |totalSeconds|Dauer der Reinigungen gesamt (Sekunden)|
 |totalSquareMeters|Gereinigter Bereich (m2)|
 |totalTime|Dauer der Reinigungen gesamt (hh:mm:ss)|
+### cleaninglog.current
+
+|ID|description|
+|-|-|
+|**cleanType**||
+|**cleanedArea**||
+|**cleanedSeconds**||
+|**cleanedTime**||
 
 ## consumable (Zubehörnutzung)
 
