@@ -17,7 +17,8 @@
 |lastCleaningMapImageURL|URL zur Karte der letzten Reinigung|
 |lastCleaningTimestamp|Unix Timestamp der letzten Reinigung|
 |lastSquareMeters|Zuletzt gereinigter Bereich (m2)|
-|lastTotalTimeString|Dauer der Reinigung (hh:mm:ss)|
+|lastTotalSeconds|Dauer der letzten Reinigung (Sekunden)|
+|lastTotalTimeString|Dauer der letzten Reinigung (hh:mm:ss)|
 |totalNumber|Anzahl der Reinigungen gesamt|
 |totalSeconds|Dauer der Reinigungen gesamt (Sekunden)|
 |totalSquareMeters|Gereinigter Bereich (m2)|
@@ -43,6 +44,8 @@
 |main_brush_reset|Reset der Hauptbürste|
 |**side_brush**|Verbleibend für die Seitenbürste (%)|
 |side_brush_reset|Reset der Seitenbürste|
+|unit_care|Verbleibend für "Andere Bauteile" (%)|
+|unit_care_reset|Reset "Andere Bauteile"|
 
 ## control (Steuerungselemente)
 
