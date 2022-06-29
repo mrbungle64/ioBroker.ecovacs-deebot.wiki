@@ -27,10 +27,10 @@
 
 |ID|description|
 |-|-|
-|**cleanType**||
-|**cleanedArea**||
-|**cleanedSeconds**||
-|**cleanedTime**||
+|cleanType|Current clean type|
+|cleanedArea|Current cleaned area (m²)|
+|cleanedSeconds|Current cleaned area (m²)|
+|cleanedTime|Current cleaning time|
 
 ## consumable
 
