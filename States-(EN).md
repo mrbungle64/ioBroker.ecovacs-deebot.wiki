@@ -17,6 +17,7 @@
 |lastCleaningMapImageURL|URL to the map of the last cleaning|
 |lastCleaningTimestamp|Unix timestamp of the last cleaning|
 |lastSquareMeters|Cleaned area during the last cleaning (m2)|
+|lastTotalSeconds|Total time of the last cleaning (seconds)|
 |lastTotalTimeString|Duration of the last cleaning (hh:mm:ss)|
 |totalNumber|Total number of cleanings|
 |totalSeconds|Duration of cleaning in seconds|
@@ -42,6 +43,8 @@
 |main_brush_reset|Reset main brush|
 |**side_brush**|Remaining duration for the side brush (%)|
 |side_brush_reset|Reset side brush|
+|unit_care|Remaining duration for "other components" (%)|
+|unit_care_reset|Reset "other components"|
 
 ## control
 
