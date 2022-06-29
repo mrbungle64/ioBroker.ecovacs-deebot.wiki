@@ -7,8 +7,8 @@
 
 ## cleaninglog
 
-* If the channel `cleaninglog` is not available, it can be activated via the setting "Display various cleaninglog values (cleaninglog)"
-* The "lastCleaning..." states are only available on models with laser and camera navigation
+* If the channel `cleaninglog` is not available, it can be activated via the setting "Display various cleaninglog values (cleaninglog)" (up to version 1.4.4)
+* The "lastCleaning..." states are only available on models with laser or camera navigation
 
 |ID|description|
 |-|-|
@@ -22,6 +22,15 @@
 |totalSeconds|Duration of cleaning in seconds|
 |totalSquareMeters|Cleaned area (m2)|
 |totalTime|Duration of cleaning (hh:mm:ss)|
+
+### cleaninglog.current
+
+|ID|description|
+|-|-|
+|**cleanType**||
+|**cleanedArea**||
+|**cleanedSeconds**||
+|**cleanedTime**||
 
 ## consumable
 
