@@ -109,10 +109,8 @@
 |ID|Beschreibung|
 |-|-|
 |**dateOfLastStartCharging**|Zeitpunkt wann das letzte Mal ein Ladevorgang gestartet wurde|
-|**dateOfLastStartCleaning**|Zeitpunkt wann das letzte Mal ein Reinigungsvorgang gestartet wurde|
 |**dateOfLastStateChange**|Zeitpunkt wann das sich letzte Mal ein Status geändert hat|
 |**timestampOfLastStartCharging**|Unix Timestamp wann das letzte Mal ein Ladevorgang gestartet wurde|
-|**timestampOfLastStartCleaning**|Unix Timestamp wann das letzte Mal ein Reinigungsvorgang gestartet wurde|
 |**timestampOfLastStateChange**|Unix Timestamp wann das sich letzte Mal ein Status geändert |
 
 ## info (diverse Informationen)
