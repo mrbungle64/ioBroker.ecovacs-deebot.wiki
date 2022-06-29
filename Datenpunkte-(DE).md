@@ -26,10 +26,10 @@
 
 |ID|description|
 |-|-|
-|**cleanType**||
-|**cleanedArea**||
-|**cleanedSeconds**||
-|**cleanedTime**||
+|cleanType|Art der Reinigung|
+|cleanedArea|Bereits gereinigte Fläche (m²)|
+|cleanedSeconds|Dauer der aktuellen Reinigung (Sekunden)|
+|cleanedTime|Dauer der aktuellen Reinigung|
 
 ## consumable (Zubehörnutzung)
 
