@@ -31,7 +31,7 @@
 | Option to control clean speed separately for each spot area | |
 | Option to control water level separately for each spot area | |
 | Delete, save and recreate saved virtual boundaries and no mop zones | |
-| Some further experimental features in the "control" channel | Enable/disable "control.exntended" channel |
+| Some further experimental features in the "control" channel | Enable/disable "control.extended" channel |
 | Use V2 Clean command for newer models (e.g. T8 and T9 series) | |
 | Use native "goToPosition" function (e.g. T8 and T9 series) | |
 | Area size for "pauseBeforeDockingChargingStation" | Adjust area size for e.g. "pauseBeforeDockingChargingStation" function |
