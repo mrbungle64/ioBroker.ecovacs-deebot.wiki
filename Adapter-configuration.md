@@ -13,6 +13,8 @@
 
 ### Extended
 
+| name | description |
+| --- | --- |
 | Display dustbox status (info.dustbox) | Enable/disable dustbox status (not available on many devices) |
 | Auto-boost suction ("control.extended.autoBoostSuction") | Enable Auto-boost suction sate |
 | Function to load a static map ("map.[mapID].loadMapImage") | Function to load a static map (not a live map) |
