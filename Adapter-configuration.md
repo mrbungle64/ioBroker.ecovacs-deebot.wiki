@@ -41,11 +41,3 @@
 | pre-selection | the default configuration for the model is used |
 | enable | enable the function if it's not the default configuration |
 | disable | disable the function if not in use |
-
-### Other ...
-
-| name | description |
-| --- | --- |
-| Suppress "unknown" value for "map.deebotPositionCurrentSpotAreaID" state | - |
-| Enable workaround for [weird battery values](https://github.com/mrbungle64/ioBroker.ecovacs-deebot/issues/34) (e.g. on Deebot 900/901) | - |
-| Use alternative API call for lastCleaningMapImageURL and lastCleaningTimestamp (Ozmo 920/950) | - |
