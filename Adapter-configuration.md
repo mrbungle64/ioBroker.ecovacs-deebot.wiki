@@ -4,10 +4,12 @@
 
 | name | description |
 | --- | --- |
-| Email | Email address used for your Ecovacs account |
-| Password | Passsword used for your Ecovacs account |
+| Email or Ecovacs-ID | Email address or Ecovacs-ID used for your Ecovacs account |
+| Password | Password used for your Ecovacs account |
 | Country code (continent) | Selection of pre-defined country codes (incl. continent) |
 | Device number | Selection for the current instance if you use multiple devices |
+| Login | Besides Ecovacs you can also choose a yeedi login |
+| Polling interval (seconds) | Polling interval for some commands to synchronize values when changed using the mobile app |
 
 ### Standard functions
 
@@ -44,7 +46,6 @@
 
 | name | description |
 | --- | --- |
-| Polling interval (seconds) | - |
 | Suppress "unknown" value for "map.deebotPositionCurrentSpotAreaID" state | - |
 | Enable workaround for [weird battery values](https://github.com/mrbungle64/ioBroker.ecovacs-deebot/issues/34) (e.g. on Deebot 900/901) | - |
 | Use alternative API call for lastCleaningMapImageURL and lastCleaningTimestamp (Ozmo 920/950) | - |
