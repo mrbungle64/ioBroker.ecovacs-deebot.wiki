@@ -40,7 +40,7 @@
 | Manually moving around (control.move) | Enable/disable "control.move" channel |
 | Automatic download of the last cleaning image | |
 
-#### Possbile values
+### Possbile values
 
 | value | description |
 | --- | --- |
