@@ -40,6 +40,8 @@
 | Manually moving around (control.move) | Enable/disable "control.move" channel |
 | Automatic download of the last cleaning image | Automatically download the image of the last cleaning process from the server (if available) |
 
+---
+
 ### Options
 
 For most settings the following options are available
