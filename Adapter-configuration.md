@@ -42,7 +42,7 @@
 
 ### Options
 
-For most options the following options are available
+For most settings the following options are available
 
 | value | description |
 | --- | --- |
