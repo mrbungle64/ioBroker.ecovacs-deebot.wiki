@@ -32,8 +32,8 @@
 | Option to control water level separately for each spot area | Enable/disable states in each spot area channel to control the water level |
 | Delete, save and recreate saved virtual boundaries and no mop zones | Enable/disable functions for virtual boundaries and no mop zones |
 | Some further experimental features in the "control" channel | Enable/disable "control.extended" channel with various functions |
-| Use V2 Clean command for newer models (e.g. T8 and T9 series) | Starting with the T8 series the newer models use a V2 variant for various command |
-| Use native "goToPosition" function (e.g. T8 and T9 series) | Enable/disable the native "goToPosition" function instead of a simulated one that is necessary for older models |
+| Use V2 clean commands for newer models (e.g. T8/T9/N8/X1 series) | Starting with the T8 series the newer models use a V2 variant for various command |
+| Use native "goToPosition" function (e.g. T8/T9/N8/X1 series) | Enable/disable the native "goToPosition" function instead of a simulated one that is necessary for older models (V2 clean commands have to be also enabled) |
 | Area size for "pauseBeforeDockingChargingStation" | Adjust area size for e.g. "pauseBeforeDockingChargingStation" function |
 | Send "pause" or "stop" ("control.extended.pauseBeforeDocking[...]") | There are models that do not respond to pause when returning to the charging station |
 | Threshold for last time presence feature (seconds) | Number of seconds that a device has to be in a room or area to recognized as present |
