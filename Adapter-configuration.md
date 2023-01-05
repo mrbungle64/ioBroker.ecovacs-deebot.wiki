@@ -1,6 +1,6 @@
 ## Adapter configuration
 
-### Account
+### Main page
 
 | name | description |
 | --- | --- |
@@ -9,20 +9,20 @@
 | Country | Selection of the country you registered your Ecovacs/yeedi account |
 | Device number | Selection for the current instance if you use multiple devices |
 | Login | Besides Ecovacs you can also choose a yeedi login |
-| Polling interval (seconds) | Polling interval for some commands to synchronize values when changed using the mobile app |
+| Polling interval (seconds) | Polling interval for some commands to synchronize values when changed by the mobile app |
 
 ### Extended
 
 | name | description |
 | --- | --- |
-| Display dustbox status (info.dustbox) | Enable/disable dustbox status (not available on many devices) |
-| Auto-boost suction ("control.extended.autoBoostSuction") | Enable Auto-boost suction sate |
-| Function to load a static map ("map.[mapID].loadMapImage") | Function to load a static map (not a live map) |
-| Create states for virtual boundaries and no mop zones | Enable/disable virtual boundaries |
+| Show dust box status (info.dustbox) | Enable/disable dust box status (not available on many devices) |
+| Auto-boost suction ("control.extended.autoBoostSuction") | Enable auto-boost suction state |
+| Function to load a static map ("map.[mapID].loadMapImage") | Function to create a static map as a base64 encoded image (not a live map) |
+| Create states for virtual boundaries and no mop zones | Enable/disable handling virtual boundaries |
 | Keep modified names ("spotAreaName") of the "spotAreas" channels | Keep modified names and do not synchronize again with the labels of the mobile app |
 | Language for spot area labels (only if labels are supported by the model) | Set language for spot area names |
-| Synchronize spotArea buttons in the "control" channel and also the labels | Enable/disable synchronization of spotArea buttons |
-| Some functions for the auto empty station (e.g. T8+ and T9+) | Some functions for the auto empty station |
+| Synchronize spot area buttons in the "control" channel and also the labels | Enable/disable synchronization of spot area buttons |
+| Some functions for the auto empty station | Some functions for the auto empty station (e.g. empty dust bin) |
 
 ### Experimental
 
