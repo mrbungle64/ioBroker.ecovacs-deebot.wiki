@@ -15,8 +15,8 @@
 
 | name | description |
 | --- | --- |
-| Show dust box status (info.dustbox) | Enable/disable dust box status (not available on many devices) |
-| Auto-boost suction ("control.extended.autoBoostSuction") | Enable auto-boost suction state |
+| Create state for the dustbox status (info.dustbox) | Enable/disable dust box status (not available on many devices) |
+| Create state for auto-boost suction ("control.extended.autoBoostSuction") | Enable auto-boost suction state |
 | Function to load a static map ("map.[mapID].loadMapImage") | Function to create a static map as a base64 encoded image (not a live map) |
 | Create states for virtual boundaries and no mop zones | Enable/disable handling virtual boundaries |
 | Keep modified names ("spotAreaName") of the "spotAreas" channels | Keep modified names and do not synchronize again with the labels of the mobile app |
