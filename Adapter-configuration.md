@@ -15,7 +15,7 @@
 
 | name | description |
 | --- | --- |
-| Create state for the dustbox status (info.dustbox) | Enable/disable dust box status (not available on many devices) |
+| Create state for the dust box status ("info.dustbox") | Enable/disable dust box status (not available on many devices) |
 | Create state for auto-boost suction ("control.extended.autoBoostSuction") | Enable auto-boost suction state |
 | Function to load a static map ("map.[mapID].loadMapImage") | Function to create a static map as a base64 encoded image (not a live map) |
 | Create states for virtual boundaries and no mop zones | Enable/disable handling virtual boundaries |
@@ -40,10 +40,12 @@
 | Manually moving around (control.move) | Enable/disable "control.move" channel |
 | Automatic download of the last cleaning image | Automatically download the image of the last cleaning process from the server (if available) |
 
-### Possible values
+### Options
+
+For most options the following options are available
 
 | value | description |
 | --- | --- |
 | pre-selection | the default configuration for the model is used |
-| enable | enable the function if it's not the default configuration |
-| disable | disable the function if not in use |
+| enable | enable the function (if it's not already the default configuration) |
+| disable | explicitly disable the function if it is not used |
