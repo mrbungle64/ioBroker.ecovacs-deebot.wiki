@@ -28,19 +28,19 @@
 
 | name | description |
 | --- | --- |
-| Option to control clean speed separately for each spot area | |
-| Option to control water level separately for each spot area | |
-| Delete, save and recreate saved virtual boundaries and no mop zones | |
-| Some further experimental features in the "control" channel | Enable/disable "control.extended" channel |
-| Use V2 Clean command for newer models (e.g. T8 and T9 series) | |
-| Use native "goToPosition" function (e.g. T8 and T9 series) | |
+| Option to control clean speed separately for each spot area | Enable/disable states in each spot area channel to control the clean speed (vacuum power) |
+| Option to control water level separately for each spot area | Enable/disable states in each spot area channel to control the water level |
+| Delete, save and recreate saved virtual boundaries and no mop zones | Enable/disable functions for virtual boundaries and no mop zones |
+| Some further experimental features in the "control" channel | Enable/disable "control.extended" channel with various functions |
+| Use V2 Clean command for newer models (e.g. T8 and T9 series) | Starting with the T8 series the newer models use a V2 variant for various command |
+| Use native "goToPosition" function (e.g. T8 and T9 series) | Enable/disable the native "goToPosition" function instead of a simulated one that is necessary for older models |
 | Area size for "pauseBeforeDockingChargingStation" | Adjust area size for e.g. "pauseBeforeDockingChargingStation" function |
-| Send "pause" or "stop" ("control.extended.pauseBeforeDocking[...]") | |
-| Threshold for last time presence feature (seconds) | |
+| Send "pause" or "stop" ("control.extended.pauseBeforeDocking[...]") | There are models that do not respond to pause when returning to the charging station |
+| Threshold for last time presence feature (seconds) | Number of seconds that a device has to be in a room or area to recognized as present |
 | Manually moving around (control.move) | Enable/disable "control.move" channel |
-| Automatic download of the last cleaning image | |
+| Automatic download of the last cleaning image | Automatically download the image of the last cleaning process from the server (if available) |
 
-### Possbile values
+### Possible values
 
 | value | description |
 | --- | --- |
